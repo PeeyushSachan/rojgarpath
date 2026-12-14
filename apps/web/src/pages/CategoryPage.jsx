@@ -4,7 +4,7 @@ import { Link, Navigate, useParams } from 'react-router-dom';
 import { ChevronDown, ChevronRight, Search, X } from 'lucide-react';
 import SiteChrome from '@/components/SiteChrome';
 import { useSidebar } from '@/components/SidebarProvider';
-import { findPost, getCategory, getPosts, slugify, ensureCategoriesLoaded } from '@/data/jobs';
+import { findPost, getCategory, getPosts, slugify, ensureCategoriesLoaded, loadPostDetail } from '@/data/jobs';
 
 function Section({ id, title, children }) {
     return (
@@ -126,33 +126,66 @@ export default function CategoryPage() {
     const [collapsed, setCollapsed] = useState({});
     const [isLoading, setIsLoading] = useState(true);
     const [loadError, setLoadError] = useState(null);
+    const [activePostDetail, setActivePostDetail] = useState(null);
+    const [detailLoading, setDetailLoading] = useState(false);
+    const [detailError, setDetailError] = useState(null);
 
-    // Ensure all categories are loaded on mount
     useEffect(() => {
         setIsLoading(true);
         setLoadError(null);
         ensureCategoriesLoaded()
-            .catch(error => {
+            .catch((error) => {
                 console.error('Failed to load categories:', error);
                 setLoadError('Failed to load category data. Please try again.');
             })
             .finally(() => setIsLoading(false));
     }, []);
 
-    // Get category - this will return immediately for main categories or from cache for expanded ones
     const cat = useMemo(() => getCategory(category), [category]);
 
-    // Close the sidebar drawer whenever the category changes
     useEffect(() => {
         setOpen(false);
     }, [category, setOpen]);
 
-    const post = useMemo(() => {
-        if (!cat) return null;
-        return (postSlug && findPost(cat, postSlug)) || getPosts(cat)[0];
-    }, [cat, postSlug]);
+    const categoryPosts = useMemo(() => (cat ? getPosts(cat) : []), [cat]);
 
-    // Show loading state while categories are being loaded
+    const metadataPost = useMemo(() => {
+        if (!cat) return null;
+        return (postSlug && findPost(cat, postSlug)) || categoryPosts[0] || null;
+    }, [cat, categoryPosts, postSlug]);
+
+    useEffect(() => {
+        let isCurrent = true;
+
+        setActivePostDetail(null);
+        setDetailError(null);
+
+        if (!cat || !metadataPost) return () => { isCurrent = false; };
+
+        const resolvedSlug = metadataPost.slug || slugify(metadataPost.title);
+        if (!resolvedSlug || !cat.slug) return () => { isCurrent = false; };
+
+        setDetailLoading(true);
+        loadPostDetail(cat.slug, resolvedSlug)
+            .then((detail) => {
+                if (!isCurrent) return;
+                setActivePostDetail(detail || metadataPost);
+                setDetailError(detail ? null : 'Unable to load this post right now.');
+            })
+            .catch((error) => {
+                console.error('Failed to load post details:', error);
+                if (isCurrent) {
+                    setDetailError('Unable to load this post right now.');
+                    setActivePostDetail(metadataPost);
+                }
+            })
+            .finally(() => {
+                if (isCurrent) setDetailLoading(false);
+            });
+
+        return () => { isCurrent = false; };
+    }, [cat, metadataPost]);
+
     if (isLoading) {
         return (
             <SiteChrome>
@@ -168,7 +201,6 @@ export default function CategoryPage() {
         );
     }
 
-    // Show error state if loading failed
     if (loadError) {
         return (
             <SiteChrome>
@@ -191,8 +223,22 @@ export default function CategoryPage() {
 
     if (!cat) return <Navigate to="/" replace />;
 
+    const post = activePostDetail || metadataPost || categoryPosts[0];
     const q = filter.trim().toLowerCase();
-    const guide = post.guide;
+    const guide = post?.guide;
+    const hasFullDetails = Boolean(post && (post.overview || post.pattern || post.syllabus || post.process || post.guide));
+
+    if (!post) {
+        return (
+            <SiteChrome>
+                <div className="mx-auto flex w-full max-w-[90rem] gap-0 px-4 py-16 lg:px-4">
+                    <div className="flex w-full items-center justify-center">
+                        <div className="rounded-md border border-slate-200 bg-slate-50 px-6 py-5 text-slate-600">No post data available for this category.</div>
+                    </div>
+                </div>
+            </SiteChrome>
+        );
+    }
 
     return (
         <SiteChrome>
@@ -296,6 +342,35 @@ export default function CategoryPage() {
                         {post.title}
                     </h1>
                     <p className="mt-2 text-sm text-slate-500">{cat.tagline}</p>
+
+                    {detailLoading && (
+                        <div className="mt-6 rounded-md border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-600">
+                            Loading detailed post information…
+                        </div>
+                    )}
+
+                    {detailError && !hasFullDetails && (
+                        <div className="mt-6 rounded-md border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">
+                            {detailError}
+                        </div>
+                    )}
+
+                    {!hasFullDetails && (
+                        <div className="mt-6 space-y-4 rounded-md border border-slate-200 bg-slate-50 p-5">
+                            <h2 className="font-display text-xl font-bold text-[#0b2b5b]">Overview</h2>
+                            <p className="max-w-[70ch] text-[15px] leading-7 text-slate-700">
+                                {post.summary || post.metadata?.currentRecruitment || 'Official recruitment details are available after opening this post.'}
+                            </p>
+                            {post.metadata && (
+                                <div className="mt-4 grid gap-3 text-sm sm:grid-cols-2">
+                                    <p><span className="font-semibold text-[#0b2b5b]">Exam:</span> {post.metadata.exam}</p>
+                                    <p><span className="font-semibold text-[#0b2b5b]">Authority:</span> {post.metadata.recruitmentAuthority}</p>
+                                    <p><span className="font-semibold text-[#0b2b5b]">Job profile:</span> {post.metadata.jobProfile}</p>
+                                    <p><span className="font-semibold text-[#0b2b5b]">Career:</span> {post.metadata.careerGrowth}</p>
+                                </div>
+                            )}
+                        </div>
+                    )}
 
                     {guide?.intro && (
                         <p className="mt-4 max-w-[70ch] text-[15px] leading-7 text-slate-700">{guide.intro}</p>

@@ -1,16 +1,27 @@
-import React, { useRef } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { NavLink, useParams } from 'react-router-dom';
 import { Menu } from 'lucide-react';
-import { categories, navCategories, slugify } from '@/data/jobs';
+import { fetchCategories } from '@/data/api';
 import { useSidebar } from '@/components/SidebarProvider';
 
-const available = new Set(categories.map((c) => c.slug));
+const navCategories = [
+    'Railway', 'Police', 'UPSC', 'SSC', 'Banking', 'Defence', 'Teaching', 'Postal', 'PSU', 'DRDO', 'ISRO', 'Judiciary', 'State Government', 'Technical Jobs', 'Medical Jobs', 'Clerk Jobs', 'Other Government Jobs'
+];
+
+const slugify = (value = '') => value.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 
 export default function CategoryNav() {
     const categoryNavRef = useRef(null);
     const dragRef = useRef({ active: false, dragged: false, pointerId: null, startX: 0, lastX: 0 });
     const { category } = useParams();
     const { open, setOpen } = useSidebar();
+    const [categories, setCategories] = useState([]);
+
+    useEffect(() => {
+        fetchCategories().then((items) => setCategories(items)).catch(() => setCategories([]));
+    }, []);
+
+    const available = new Set(categories.map((c) => c.slug));
     const activeCat = categories.find((c) => c.slug === category);
     const hamburgerLabel = activeCat ? `${activeCat.name} posts` : 'Posts';
 

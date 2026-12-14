@@ -1,7 +1,7 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Search, ChevronDown, X, ShieldCheck } from 'lucide-react';
-import { categories, getPosts, slugify } from '@/data/jobs';
+import { fetchCategories } from '@/data/api';
 import { organizations, states } from '@/data/governmentData';
 
 const generalLinks = [
@@ -27,20 +27,22 @@ export default function TopHeader() {
     const [query, setQuery] = useState('');
     const [menuOpen, setMenuOpen] = useState(false);
     const [searchOpen, setSearchOpen] = useState(false);
+    const [categories, setCategories] = useState([]);
     const navigate = useNavigate();
+
+    useEffect(() => {
+        fetchCategories().then((items) => setCategories(items)).catch(() => setCategories([]));
+    }, []);
 
     const results = query.trim().length > 1
         ? [
             ...categories.flatMap((c) => {
             const needle = query.trim().toLowerCase();
             const categoryMatch = `${c.name} ${c.tagline}`.toLowerCase().includes(needle);
-            return getPosts(c)
-                .filter((p) => categoryMatch || [p.title, p.overview, ...(p.eligibility || []), ...(p.syllabus || []), p.metadata?.exam, p.metadata?.organization]
-                    .filter(Boolean)
-                    .join(' ')
-                    .toLowerCase()
-                    .includes(needle))
-                .map((p) => ({ label: p.title, cat: c.name, to: `/jobs/${c.slug}/${slugify(p.title)}` }));
+            const posts = Array.isArray(c.posts) ? c.posts : [];
+            return posts
+                .filter((p) => categoryMatch || [p.title, p.short_summary].filter(Boolean).join(' ').toLowerCase().includes(needle))
+                .map((p) => ({ label: p.title, cat: c.name, to: `/jobs/${c.slug}/${p.slug}` }));
             }),
             ...states
                 .filter((state) => state.toLowerCase().includes(query.trim().toLowerCase()))

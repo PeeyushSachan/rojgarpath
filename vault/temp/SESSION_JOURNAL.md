@@ -1,4383 +1,6 @@
 # SESSION_JOURNAL.md (rotated - earlier entries trimmed)
 
-.393Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:15:01.654Z click
-- element: {"tag":"button","role":null,"ariaLabel":null,"name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"SPECIAL RECRUITMENT"}
-
-## 2026-08-23 07:15:01.660Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:15:03.298Z click
-- element: {"tag":"button","role":null,"ariaLabel":null,"name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"TECHNICAL & ENGINEERING"}
-
-## 2026-08-23 07:15:03.304Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:15:04.865Z click
-- element: {"tag":"button","role":null,"ariaLabel":null,"name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"NTPC - UNDER GRADUATE"}
-
-## 2026-08-23 07:15:04.870Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:15:07.205Z click
-- element: {"tag":"button","role":null,"ariaLabel":null,"name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"NTPC - GRADUATE"}
-
-## 2026-08-23 07:15:07.208Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:15:24.746Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police"}
-
-## 2026-08-23 07:15:24.748Z navigate
-- url: http://localhost:3000/jobs/police
-- via: pushState
-
-## 2026-08-23 07:15:26.152Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"UPSC"}
-
-## 2026-08-23 07:15:26.153Z navigate
-- url: http://localhost:3000/jobs/upsc
-- via: pushState
-
-## 2026-08-23 07:15:27.202Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"SSC"}
-
-## 2026-08-23 07:15:27.203Z navigate
-- url: http://localhost:3000/jobs/ssc
-- via: pushState
-
-## 2026-08-23 07:15:27.688Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Banking"}
-
-## 2026-08-23 07:15:27.688Z navigate
-- url: http://localhost:3000/jobs/banking
-- via: pushState
-
-## 2026-08-23 07:15:28.387Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Defence"}
-
-## 2026-08-23 07:15:28.387Z navigate
-- url: http://localhost:3000/jobs/defence
-- via: pushState
-
-## 2026-08-23 07:15:29.061Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Teaching"}
-
-## 2026-08-23 07:15:29.062Z navigate
-- url: http://localhost:3000/jobs/teaching
-- via: pushState
-
-## 2026-08-23 07:15:29.588Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Postal"}
-
-## 2026-08-23 07:15:29.589Z navigate
-- url: http://localhost:3000/jobs/postal
-- via: pushState
-
-## 2026-08-23 07:15:30.103Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"PSU"}
-
-## 2026-08-23 07:15:30.104Z navigate
-- url: http://localhost:3000/jobs/psu
-- via: pushState
-
-## 2026-08-23 07:15:30.682Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"DRDO"}
-
-## 2026-08-23 07:15:30.683Z navigate
-- url: http://localhost:3000/jobs/drdo
-- via: pushState
-
-## 2026-08-23 07:15:31.522Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"ISRO"}
-
-## 2026-08-23 07:15:31.523Z navigate
-- url: http://localhost:3000/jobs/isro
-- via: pushState
-
-## 2026-08-23 07:15:32.123Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Judiciary"}
-
-## 2026-08-23 07:15:32.124Z navigate
-- url: http://localhost:3000/jobs/judiciary
-- via: pushState
-
-## 2026-08-23 07:15:32.576Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"State Government"}
-
-## 2026-08-23 07:15:32.577Z navigate
-- url: http://localhost:3000/jobs/state-government
-- via: pushState
-
-## 2026-08-23 07:15:33.254Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Technical Jobs"}
-
-## 2026-08-23 07:15:33.255Z navigate
-- url: http://localhost:3000/jobs/technical-jobs
-- via: pushState
-
-## 2026-08-23 07:15:33.682Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Medical Jobs"}
-
-## 2026-08-23 07:15:33.683Z navigate
-- url: http://localhost:3000/jobs/medical-jobs
-- via: pushState
-
-## 2026-08-23 07:15:34.153Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Clerk Jobs"}
-
-## 2026-08-23 07:15:34.154Z navigate
-- url: http://localhost:3000/jobs/clerk-jobs
-- via: pushState
-
-## 2026-08-23 07:15:34.627Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Other Government Jobs"}
-
-## 2026-08-23 07:15:34.628Z navigate
-- url: http://localhost:3000/jobs/other-government-jobs
-- via: pushState
-
-## 2026-08-23 07:15:35.937Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
-
-## 2026-08-23 07:15:35.938Z navigate
-- url: http://localhost:3000/jobs/railway
-- via: pushState
-
-## 2026-08-23 07:15:35.942Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:15:37.251Z click
-- element: {"tag":"button","role":null,"ariaLabel":null,"name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"NTPC - UNDER GRADUATE"}
-
-## 2026-08-23 07:15:37.256Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:15:39.570Z click
-- element: {"tag":"button","role":null,"ariaLabel":null,"name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"NTPC - GRADUATE"}
-
-## 2026-08-23 07:15:39.576Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:15:40.408Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Chief Commercial Cum Ticket Supervisor"}
-
-## 2026-08-23 07:15:40.409Z navigate
-- url: http://localhost:3000/jobs/railway/chief-commercial-cum-ticket-supervisor
-- via: pushState
-
-## 2026-08-23 07:15:40.412Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:15:44.344Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Commercial Cum Ticket Clerk"}
-
-## 2026-08-23 07:15:44.345Z navigate
-- url: http://localhost:3000/jobs/railway/commercial-cum-ticket-clerk
-- via: pushState
-
-## 2026-08-23 07:15:44.350Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:15:44.773Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Accounts Clerk Cum Typist"}
-
-## 2026-08-23 07:15:44.775Z navigate
-- url: http://localhost:3000/jobs/railway/accounts-clerk-cum-typist
-- via: pushState
-
-## 2026-08-23 07:15:44.781Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:15:45.366Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Junior Clerk Cum Typist"}
-
-## 2026-08-23 07:15:45.366Z navigate
-- url: http://localhost:3000/jobs/railway/junior-clerk-cum-typist
-- via: pushState
-
-## 2026-08-23 07:15:45.369Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:15:46.049Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Trains Clerk"}
-
-## 2026-08-23 07:15:46.050Z navigate
-- url: http://localhost:3000/jobs/railway/trains-clerk
-- via: pushState
-
-## 2026-08-23 07:15:46.056Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:15:46.740Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Chief Commercial Cum Ticket Supervisor"}
-
-## 2026-08-23 07:15:46.741Z navigate
-- url: http://localhost:3000/jobs/railway/chief-commercial-cum-ticket-supervisor
-- via: pushState
-
-## 2026-08-23 07:15:46.748Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:15:47.293Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Station Master"}
-
-## 2026-08-23 07:15:47.294Z navigate
-- url: http://localhost:3000/jobs/railway/station-master
-- via: pushState
-
-## 2026-08-23 07:15:47.301Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:15:47.714Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Goods Train Manager"}
-
-## 2026-08-23 07:15:47.715Z navigate
-- url: http://localhost:3000/jobs/railway/goods-train-manager
-- via: pushState
-
-## 2026-08-23 07:15:47.722Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:15:48.187Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Junior Account Assistant Cum Typist"}
-
-## 2026-08-23 07:15:48.188Z navigate
-- url: http://localhost:3000/jobs/railway/junior-account-assistant-cum-typist
-- via: pushState
-
-## 2026-08-23 07:15:48.207Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:15:48.634Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Senior Clerk Cum Typist"}
-
-## 2026-08-23 07:15:48.635Z navigate
-- url: http://localhost:3000/jobs/railway/senior-clerk-cum-typist
-- via: pushState
-
-## 2026-08-23 07:15:48.641Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:15:49.034Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Senior Commercial Cum Ticket Clerk"}
-
-## 2026-08-23 07:15:49.036Z navigate
-- url: http://localhost:3000/jobs/railway/senior-commercial-cum-ticket-clerk
-- via: pushState
-
-## 2026-08-23 07:15:49.042Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:15:50.541Z click
-- element: {"tag":"button","role":null,"ariaLabel":null,"name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"TECHNICAL & ENGINEERING"}
-
-## 2026-08-23 07:15:50.548Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:15:51.279Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Assistant Loco Pilot (ALP)"}
-
-## 2026-08-23 07:15:51.280Z navigate
-- url: http://localhost:3000/jobs/railway/assistant-loco-pilot-alp
-- via: pushState
-
-## 2026-08-23 07:15:51.286Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:15:51.666Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Technician"}
-
-## 2026-08-23 07:15:51.667Z navigate
-- url: http://localhost:3000/jobs/railway/technician
-- via: pushState
-
-## 2026-08-23 07:15:51.674Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:15:52.128Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Junior Engineer (JE)"}
-
-## 2026-08-23 07:15:52.129Z navigate
-- url: http://localhost:3000/jobs/railway/junior-engineer-je
-- via: pushState
-
-## 2026-08-23 07:15:52.141Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:15:54.937Z click
-- element: {"tag":"button","role":null,"ariaLabel":null,"name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"LEVEL-1 / GROUP-D"}
-
-## 2026-08-23 07:15:54.943Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:15:56.564Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Track Maintainer Grade IV"}
-
-## 2026-08-23 07:15:56.565Z navigate
-- url: http://localhost:3000/jobs/railway/track-maintainer-grade-iv
-- via: pushState
-
-## 2026-08-23 07:15:56.573Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:15:56.931Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Pointsman"}
-
-## 2026-08-23 07:15:56.932Z navigate
-- url: http://localhost:3000/jobs/railway/pointsman
-- via: pushState
-
-## 2026-08-23 07:15:56.940Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:15:57.403Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Assistant P-Way"}
-
-## 2026-08-23 07:15:57.404Z navigate
-- url: http://localhost:3000/jobs/railway/assistant-p-way
-- via: pushState
-
-## 2026-08-23 07:15:57.407Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:15:57.862Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Assistant Bridge"}
-
-## 2026-08-23 07:15:57.863Z navigate
-- url: http://localhost:3000/jobs/railway/assistant-bridge
-- via: pushState
-
-## 2026-08-23 07:15:57.870Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:15:58.317Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Assistant Track Machine"}
-
-## 2026-08-23 07:15:58.319Z navigate
-- url: http://localhost:3000/jobs/railway/assistant-track-machine
-- via: pushState
-
-## 2026-08-23 07:15:58.330Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:15:59.938Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Assistant Signal & Telecom"}
-
-## 2026-08-23 07:15:59.940Z navigate
-- url: http://localhost:3000/jobs/railway/assistant-signal-telecom
-- via: pushState
-
-## 2026-08-23 07:15:59.946Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:16:00.509Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Assistant TL & AC"}
-
-## 2026-08-23 07:16:00.510Z navigate
-- url: http://localhost:3000/jobs/railway/assistant-tl-ac
-- via: pushState
-
-## 2026-08-23 07:16:00.517Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:16:01.237Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Assistant Operations"}
-
-## 2026-08-23 07:16:01.238Z navigate
-- url: http://localhost:3000/jobs/railway/assistant-operations
-- via: pushState
-
-## 2026-08-23 07:16:01.245Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:16:01.717Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Assistant Loco Shed"}
-
-## 2026-08-23 07:16:01.718Z navigate
-- url: http://localhost:3000/jobs/railway/assistant-loco-shed
-- via: pushState
-
-## 2026-08-23 07:16:01.723Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:16:02.412Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Assistant C&W"}
-
-## 2026-08-23 07:16:02.412Z navigate
-- url: http://localhost:3000/jobs/railway/assistant-c-w
-- via: pushState
-
-## 2026-08-23 07:16:02.416Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:16:02.836Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Assistant Track Machine"}
-
-## 2026-08-23 07:16:02.837Z navigate
-- url: http://localhost:3000/jobs/railway/assistant-track-machine
-- via: pushState
-
-## 2026-08-23 07:16:02.844Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:16:03.275Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Assistant Bridge"}
-
-## 2026-08-23 07:16:03.276Z navigate
-- url: http://localhost:3000/jobs/railway/assistant-bridge
-- via: pushState
-
-## 2026-08-23 07:16:03.281Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:16:03.929Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Assistant P-Way"}
-
-## 2026-08-23 07:16:03.931Z navigate
-- url: http://localhost:3000/jobs/railway/assistant-p-way
-- via: pushState
-
-## 2026-08-23 07:16:03.938Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:16:04.386Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Pointsman"}
-
-## 2026-08-23 07:16:04.387Z navigate
-- url: http://localhost:3000/jobs/railway/pointsman
-- via: pushState
-
-## 2026-08-23 07:16:04.391Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:16:04.839Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Track Maintainer Grade IV"}
-
-## 2026-08-23 07:16:04.840Z navigate
-- url: http://localhost:3000/jobs/railway/track-maintainer-grade-iv
-- via: pushState
-
-## 2026-08-23 07:16:04.845Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:16:06.294Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Other Assistant Posts"}
-
-## 2026-08-23 07:16:06.295Z navigate
-- url: http://localhost:3000/jobs/railway/other-assistant-posts
-- via: pushState
-
-## 2026-08-23 07:16:06.302Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:16:09.074Z click
-- element: {"tag":"button","role":null,"ariaLabel":null,"name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"LEVEL-1 / GROUP-D"}
-
-## 2026-08-23 07:16:09.077Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:16:11.175Z click
-- element: {"tag":"button","role":null,"ariaLabel":null,"name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"NTPC - UNDER GRADUATE"}
-
-## 2026-08-23 07:16:11.178Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787468734956:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787468734956:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:23:48.087Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police"}
-
-## 2026-08-23 07:23:48.088Z navigate
-- url: http://localhost:3000/jobs/police
-- via: pushState
-
-## 2026-08-23 07:23:49.032Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"UPSC"}
-
-## 2026-08-23 07:23:49.033Z navigate
-- url: http://localhost:3000/jobs/upsc
-- via: pushState
-
-## 2026-08-23 07:23:49.627Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"UPSC"}
-
-## 2026-08-23 07:23:49.628Z navigate
-- url: http://localhost:3000/jobs/upsc
-- via: replaceState
-
-## 2026-08-23 07:23:49.969Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Banking"}
-
-## 2026-08-23 07:23:49.970Z navigate
-- url: http://localhost:3000/jobs/banking
-- via: pushState
-
-## 2026-08-23 07:23:50.485Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"SSC"}
-
-## 2026-08-23 07:23:50.485Z navigate
-- url: http://localhost:3000/jobs/ssc
-- via: pushState
-
-## 2026-08-23 07:23:51.048Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Banking"}
-
-## 2026-08-23 07:23:51.049Z navigate
-- url: http://localhost:3000/jobs/banking
-- via: pushState
-
-## 2026-08-23 07:23:51.621Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Defence"}
-
-## 2026-08-23 07:23:51.622Z navigate
-- url: http://localhost:3000/jobs/defence
-- via: pushState
-
-## 2026-08-23 07:23:52.264Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Teaching"}
-
-## 2026-08-23 07:23:52.265Z navigate
-- url: http://localhost:3000/jobs/teaching
-- via: pushState
-
-## 2026-08-23 07:23:52.946Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Postal"}
-
-## 2026-08-23 07:23:52.947Z navigate
-- url: http://localhost:3000/jobs/postal
-- via: pushState
-
-## 2026-08-23 07:26:02.962Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://127.0.0.1:3000/src/pages/CategoryPage.jsx?t=1787469962851:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://127.0.0.1:3000/src/components/SiteChrome.jsx?t=1787469962851:6:38)
-        at CategoryPage (http://127.0.0.1:3000/src/pages/CategoryPage.jsx?t=1787469962851:70:7)
-        at RenderedRoute (http://127.0.0.1:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://127.0.0.1:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://127.0.0.1:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://127.0.0.1:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://127.0.0.1:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:26:13.673Z load
-- url: http://127.0.0.1:3000/
-
-## 2026-08-23 07:26:13.699Z navigate
-- url: http://127.0.0.1:3000/
-- via: replaceState
-
-## 2026-08-23 07:26:13.854Z load
-- url: http://127.0.0.1:3000/disclaimer
-
-## 2026-08-23 07:26:13.878Z navigate
-- url: http://127.0.0.1:3000/disclaimer
-- via: replaceState
-
-## 2026-08-23 07:26:14.023Z load
-- url: http://127.0.0.1:3000/
-
-## 2026-08-23 07:26:14.046Z navigate
-- url: http://127.0.0.1:3000/
-- via: replaceState
-
-## 2026-08-23 07:26:14.165Z click
-- element: {"tag":"button","role":null,"ariaLabel":"Open website menu","name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Menu"}
-
-## 2026-08-23 07:26:14.203Z load
-- url: http://127.0.0.1:3000/disclaimer
-
-## 2026-08-23 07:26:14.225Z navigate
-- url: http://127.0.0.1:3000/disclaimer
-- via: replaceState
-
-## 2026-08-23 07:26:14.366Z load
-- url: http://127.0.0.1:3000/
-
-## 2026-08-23 07:26:14.390Z navigate
-- url: http://127.0.0.1:3000/
-- via: replaceState
-
-## 2026-08-23 07:26:14.511Z click
-- element: {"tag":"button","role":null,"ariaLabel":"Open website menu","name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Menu"}
-
-## 2026-08-23 07:26:14.548Z load
-- url: http://127.0.0.1:3000/disclaimer
-
-## 2026-08-23 07:26:14.571Z navigate
-- url: http://127.0.0.1:3000/disclaimer
-- via: replaceState
-
-## 2026-08-23 07:27:18.179Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Disclaimer"}
-
-## 2026-08-23 07:27:18.180Z navigate
-- url: http://localhost:3000/disclaimer
-- via: pushState
-
-## 2026-08-23 07:30:32.693Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Medical Jobs"}
-
-## 2026-08-23 07:30:32.694Z navigate
-- url: http://localhost:3000/jobs/medical-jobs
-- via: pushState
-
-## 2026-08-23 07:30:34.247Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Technical Jobs"}
-
-## 2026-08-23 07:30:34.248Z navigate
-- url: http://localhost:3000/jobs/technical-jobs
-- via: pushState
-
-## 2026-08-23 07:30:35.874Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Medical Jobs"}
-
-## 2026-08-23 07:30:35.875Z navigate
-- url: http://localhost:3000/jobs/medical-jobs
-- via: pushState
-
-## 2026-08-23 07:30:53.452Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police"}
-
-## 2026-08-23 07:30:53.453Z navigate
-- url: http://localhost:3000/jobs/police
-- via: pushState
-
-## 2026-08-23 07:30:54.749Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"UPSC"}
-
-## 2026-08-23 07:30:54.750Z navigate
-- url: http://localhost:3000/jobs/upsc
-- via: pushState
-
-## 2026-08-23 07:30:55.614Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police"}
-
-## 2026-08-23 07:30:55.616Z navigate
-- url: http://localhost:3000/jobs/police
-- via: pushState
-
-## 2026-08-23 07:30:56.768Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police Head Constable"}
-
-## 2026-08-23 07:30:56.769Z navigate
-- url: http://localhost:3000/jobs/police/police-head-constable
-- via: pushState
-
-## 2026-08-23 07:30:58.288Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police Constable"}
-
-## 2026-08-23 07:30:58.289Z navigate
-- url: http://localhost:3000/jobs/police/police-constable
-- via: pushState
-
-## 2026-08-23 07:30:58.911Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police Head Constable"}
-
-## 2026-08-23 07:30:58.913Z navigate
-- url: http://localhost:3000/jobs/police/police-head-constable
-- via: pushState
-
-## 2026-08-23 07:30:59.729Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police Inspector"}
-
-## 2026-08-23 07:30:59.730Z navigate
-- url: http://localhost:3000/jobs/police/police-inspector
-- via: pushState
-
-## 2026-08-23 07:31:00.449Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police Sub-Inspector"}
-
-## 2026-08-23 07:31:00.449Z navigate
-- url: http://localhost:3000/jobs/police/police-sub-inspector
-- via: pushState
-
-## 2026-08-23 07:31:01.049Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police Inspector"}
-
-## 2026-08-23 07:31:01.051Z navigate
-- url: http://localhost:3000/jobs/police/police-inspector
-- via: pushState
-
-## 2026-08-23 07:31:01.816Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"CAPF Assistant Commandant"}
-
-## 2026-08-23 07:31:01.817Z navigate
-- url: http://localhost:3000/jobs/police/capf-assistant-commandant
-- via: pushState
-
-## 2026-08-23 07:31:04.665Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
-
-## 2026-08-23 07:31:04.666Z navigate
-- url: http://localhost:3000/jobs/railway
-- via: pushState
-
-## 2026-08-23 07:31:04.677Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:31:45.762Z load
-- url: http://192.168.29.29:3000/jobs/railway/trains-clerk
-
-## 2026-08-23 07:31:46.103Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:31:51.827Z load
-- url: http://192.168.29.29:3000/jobs/railway/trains-clerk
-
-## 2026-08-23 07:31:52.230Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:31:55.696Z click
-- element: {"tag":"button","role":null,"ariaLabel":"Open Railway posts sidebar","name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
-
-## 2026-08-23 07:31:55.738Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:32:01.922Z click
-- element: {"tag":"button","role":null,"ariaLabel":"Close sidebar","name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":""}
-
-## 2026-08-23 07:32:01.981Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:32:03.094Z click
-- element: {"tag":"button","role":null,"ariaLabel":"Open Railway posts sidebar","name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
-
-## 2026-08-23 07:32:03.125Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:32:04.577Z click
-- element: {"tag":"button","role":null,"ariaLabel":"Close sidebar","name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":""}
-
-## 2026-08-23 07:32:04.634Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:32:07.654Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
-
-## 2026-08-23 07:32:07.657Z navigate
-- url: http://192.168.29.29:3000/jobs/railway
-- via: pushState
-
-## 2026-08-23 07:32:07.702Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:32:08.931Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
-
-## 2026-08-23 07:32:08.933Z navigate
-- url: http://192.168.29.29:3000/jobs/railway
-- via: replaceState
-
-## 2026-08-23 07:32:09.005Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:32:10.203Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Home"}
-
-## 2026-08-23 07:32:10.205Z navigate
-- url: http://192.168.29.29:3000/
-- via: pushState
-
-## 2026-08-23 07:32:17.988Z click
-- element: {"tag":"div","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"/RRB NTPC 2024 notification live/SSC CGL Tier 2 admit card released/UPSC CSE prelims answer key published/Delhi Police SI physical test schedule out/State Police Constable 8,200 vacancies/RRB NTPC 2024 notification live/SSC CGL Tier 2 admit card released/UPSC CSE prelims answer key published/Delhi Police SI physical test schedule out/State Police Constable 8,200 vacancies"}
-
-## 2026-08-23 07:32:22.061Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
-
-## 2026-08-23 07:32:22.063Z navigate
-- url: http://192.168.29.29:3000/jobs/railway
-- via: pushState
-
-## 2026-08-23 07:32:22.177Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:32:23.080Z click
-- element: {"tag":"button","role":null,"ariaLabel":"Open Railway posts sidebar","name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
-
-## 2026-08-23 07:32:23.107Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:32:28.810Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Junior Translator / Hindi Translator"}
-
-## 2026-08-23 07:32:28.813Z navigate
-- url: http://192.168.29.29:3000/jobs/railway/junior-translator-hindi-translator
-- via: pushState
-
-## 2026-08-23 07:32:28.869Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:32:28.942Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:32:29.113Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
-
-## 2026-08-23 07:32:29.114Z navigate
-- url: http://192.168.29.29:3000/jobs/railway
-- via: pushState
-
-## 2026-08-23 07:32:29.166Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:32:29.834Z click
-- element: {"tag":"button","role":null,"ariaLabel":"Open Railway posts sidebar","name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
-
-## 2026-08-23 07:32:29.853Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:32:30.601Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Junior Translator / Hindi Translator"}
-
-## 2026-08-23 07:32:30.602Z navigate
-- url: http://192.168.29.29:3000/jobs/railway/junior-translator-hindi-translator
-- via: pushState
-
-## 2026-08-23 07:32:30.621Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:32:30.709Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:32:31.261Z click
-- element: {"tag":"button","role":null,"ariaLabel":"Open Railway posts sidebar","name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
-
-## 2026-08-23 07:32:31.287Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:32:32.454Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Staff & Welfare Inspector"}
-
-## 2026-08-23 07:32:32.455Z navigate
-- url: http://192.168.29.29:3000/jobs/railway/staff-welfare-inspector
-- via: pushState
-
-## 2026-08-23 07:32:32.477Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:32:32.523Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:32:33.181Z click
-- element: {"tag":"button","role":null,"ariaLabel":"Open Railway posts sidebar","name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
-
-## 2026-08-23 07:32:33.201Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:32:34.013Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Chief Law Assistant"}
-
-## 2026-08-23 07:32:34.014Z navigate
-- url: http://192.168.29.29:3000/jobs/railway/chief-law-assistant
-- via: pushState
-
-## 2026-08-23 07:32:34.035Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:32:34.108Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:32:37.150Z click
-- element: {"tag":"article","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Home/Railway/Chief Law AssistantChief Law AssistantRRB and RRC recruitment across technical, non-technical and Level 1 posts.Exam: RRB Isolated Categories recruitmentAuthority: Railway Recruitment BoardsJob profile: Chief Law Assistant work follows the operational, technical or public-service responsibilities of the education, legal, publicity, welfare, translation and ministerial services.Career: Promotion, transfer and service conditions follow the applicable service rules and recruitment notification.This is evergreen post information. No current vacancy, date, fee or active application is claimed here; check the official source for live recruitment.Verify details on the official authority websiteJob OverviewChief Law Assistant is a specialist Railway isolated-category post. The current CEN sets the subject, professional qualification, language, skill, teaching or experience requirements for the particular post.Eligibility CriteriaThe post-specific CEN controls degree, subject, teacher training, language, shorthand, experience, age and other conditions.Exam PatternStageComponentMarks / DurationRecruitment stagesComputer-based examination followed by a skill, teaching, translation or performance test where prescribed, then verification and medical assessment.Read the current official notificationSyllabusGeneral awareness and railway knowledgeProfessional or subject knowledgeLanguage, teaching, translation or skill content as notifiedApplication Process1Read the current notification on the recruiting authority website before applying.2Complete the authority's registration and application form using certificates that match the required details.3Attend only the stages listed in the current notification and retain the application and admit-card records.4Complete document verification and any applicable medical or skill assessment after shortlisting.Important DatesRecruitment cycleVaries; check the official authority calendar and notificationSalary and BenefitsPay leve..."}
-
-## 2026-08-23 07:32:37.519Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Verify details on the official authority website"}
-
-## 2026-08-23 07:32:58.802Z click
-- element: {"tag":"button","role":null,"ariaLabel":"Open Railway posts sidebar","name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
-
-## 2026-08-23 07:32:58.838Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:33:03.149Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Commercial Cum Ticket Clerk"}
-
-## 2026-08-23 07:33:03.151Z navigate
-- url: http://192.168.29.29:3000/jobs/railway/commercial-cum-ticket-clerk
-- via: pushState
-
-## 2026-08-23 07:33:03.180Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:33:03.259Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:33:04.254Z click
-- element: {"tag":"button","role":null,"ariaLabel":"Open Railway posts sidebar","name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
-
-## 2026-08-23 07:33:04.282Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:33:05.043Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Accounts Clerk Cum Typist"}
-
-## 2026-08-23 07:33:05.044Z navigate
-- url: http://192.168.29.29:3000/jobs/railway/accounts-clerk-cum-typist
-- via: pushState
-
-## 2026-08-23 07:33:05.070Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:33:05.130Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:33:05.948Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police"}
-
-## 2026-08-23 07:33:05.949Z navigate
-- url: http://192.168.29.29:3000/jobs/police
-- via: pushState
-
-## 2026-08-23 07:33:07.232Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"UPSC"}
-
-## 2026-08-23 07:33:07.232Z navigate
-- url: http://192.168.29.29:3000/jobs/upsc
-- via: pushState
-
-## 2026-08-23 07:33:07.750Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"SSC"}
-
-## 2026-08-23 07:33:07.751Z navigate
-- url: http://192.168.29.29:3000/jobs/ssc
-- via: pushState
-
-## 2026-08-23 07:33:08.293Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"SSC"}
-
-## 2026-08-23 07:33:08.294Z navigate
-- url: http://192.168.29.29:3000/jobs/ssc
-- via: replaceState
-
-## 2026-08-23 07:33:08.805Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Banking"}
-
-## 2026-08-23 07:33:08.806Z navigate
-- url: http://192.168.29.29:3000/jobs/banking
-- via: pushState
-
-## 2026-08-23 07:33:09.742Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Defence"}
-
-## 2026-08-23 07:33:09.743Z navigate
-- url: http://192.168.29.29:3000/jobs/defence
-- via: pushState
-
-## 2026-08-23 07:33:10.738Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Teaching"}
-
-## 2026-08-23 07:33:10.739Z navigate
-- url: http://192.168.29.29:3000/jobs/teaching
-- via: pushState
-
-## 2026-08-23 07:33:11.785Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Postal"}
-
-## 2026-08-23 07:33:11.786Z navigate
-- url: http://192.168.29.29:3000/jobs/postal
-- via: pushState
-
-## 2026-08-23 07:33:13.271Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
-
-## 2026-08-23 07:33:13.272Z navigate
-- url: http://192.168.29.29:3000/jobs/railway
-- via: pushState
-
-## 2026-08-23 07:33:13.333Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:33:14.191Z click
-- element: {"tag":"button","role":null,"ariaLabel":"Open Railway posts sidebar","name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
-
-## 2026-08-23 07:33:14.211Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:35:19.160Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
-
-## 2026-08-23 07:35:19.161Z navigate
-- url: http://localhost:3000/jobs/railway
-- via: replaceState
-
-## 2026-08-23 07:35:19.174Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:37:38.427Z click
-- element: {"tag":"div","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway TutorialNTPC - UNDER GRADUATECommercial Cum Ticket ClerkAccounts Clerk Cum TypistJunior Clerk Cum TypistTrains ClerkNTPC - GRADUATEChief Commercial Cum Ticket SupervisorStation MasterGoods Train ManagerJunior Account Assistant Cum TypistSenior Clerk Cum TypistSenior Commercial Cum Ticket ClerkTECHNICAL & ENGINEERINGAssistant Loco Pilot (ALP)TechnicianJunior Engineer (JE)Depot Material Superintendent (DMS)Chemical & Metallurgical Assistant (CMA)Chemical SupervisorMetallurgical SupervisorJUNIOR ENGINEER - SPECIALIZATIONSJE CivilJE P-WayJE WorksJE ElectricalJE MechanicalJE SignalJE TelecommunicationJE S&TJE Track MachineJE Carriage & WagonJE DieselJE WorkshopOther JE DisciplinesLEVEL-1 / GROUP-DTrack Maintainer Grade IVPointsmanAssistant P-WayAssistant BridgeAssistant Track MachineAssistant C&WAssistant Loco ShedAssistant OperationsAssistant TL & ACAssistant Signal & TelecomOther Assistant PostsSECTION CONTROLLERSection ControllerRPFRPF ConstableRPF Sub Inspector (SI)PARAMEDICALNursing SuperintendentPharmacistHealth & Malaria InspectorLaboratory AssistantRadiographer / X-Ray TechnicianECG TechnicianDialysis TechnicianDieticianPhysiotherapistDental HygienistOccupational TherapistAudiologist & Speech TherapistOther Paramedical PostsMINISTERIAL & ISOLATED CATEGORIESJunior Translator / Hindi TranslatorSenior Publicity InspectorStaff & Welfare InspectorChief Law AssistantLibrarianPrimary TeacherTrained Graduate Teacher (TGT)Post Graduate Teacher (PGT)Physical Training InstructorMusic TeacherJunior StenographerSenior StenographerLaboratory AssistantOther Isolated PostsAPPRENTICE / RRCRRC ApprenticeAct ApprenticeTrade ApprenticeSPECIAL RECRUITMENTSports QuotaScouts & Guides QuotaCultural QuotaOther Special RecruitmentHome/Railway/Commercial Cum Ticket ClerkCommercial Cum Ticket ClerkRRB and RRC recruitment across technical, non-technical and Level 1 posts.Exam: RRB NTPC recruitmentAuthority: Railway Recruitment BoardsJob profile: Ticket issue and checking support, pas..."}
-
-## 2026-08-23 07:40:10.035Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Home"}
-
-## 2026-08-23 07:40:10.035Z navigate
-- url: http://localhost:3000/
-- via: pushState
-
-## 2026-08-23 07:42:42.938Z click
-- element: {"tag":"section","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Sarkari Naukri ReferenceEvery government exam,documentedstep by step.Eligibility, exam pattern, syllabus, application process, important dates and pay level for central and state government posts, written in plain language and organised like a manual.Start with Police jobs Browse SSC examsMost read this weekPolice ConstablePoliceCommercial Cum Ticket ClerkRailwaySSC CGLSSCIAS - Civil Services ExamUPSCIBPS PO / Management TraineeBankingNDA and Naval Academy Officer EntryDefenceCTET Paper I and Paper IITeachingIndia Post Gramin Dak SevakPostalDRDO Scientist BDRDOISRO Scientist / Engineer SCISROPSU Engineer through GATEPSUCivil Judge / Judicial ServiceJudiciaryGovernment Junior EngineerTechnical JobsNursing OfficerMedical JobsJunior Assistant / ClerkClerk JobsState Government Assistant / ClerkState GovernmentGovernment Jobs after 10th, 12th, ITI or GraduationOther Government Jobs"}
-
-## 2026-08-23 07:45:27.698Z load
-- url: http://192.168.29.29:3000/jobs/railway
-
-## 2026-08-23 07:45:28.365Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://192.168.29.29:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://192.168.29.29:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://192.168.29.29:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://192.168.29.29:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 07:56:29.972Z load
-- url: http://192.168.29.29:3000/
-
-## 2026-08-23 07:56:30.312Z navigate
-- url: http://192.168.29.29:3000/
-- via: replaceState
-
-## 2026-08-23 07:57:48.044Z load
-- url: http://127.0.0.1:3000/disclaimer
-
-## 2026-08-23 07:57:48.068Z load
-- url: http://localhost:3000/
-
-## 2026-08-23 10:01:54.763Z click
-- element: {"tag":"main","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"/RRB NTPC 2024 notification live/SSC CGL Tier 2 admit card released/UPSC CSE prelims answer key published/Delhi Police SI physical test schedule out/State Police Constable 8,200 vacancies/RRB NTPC 2024 notification live/SSC CGL Tier 2 admit card released/UPSC CSE prelims answer key published/Delhi Police SI physical test schedule out/State Police Constable 8,200 vacanciesSarkari Naukri ReferenceEvery government exam,documentedstep by step.Eligibility, exam pattern, syllabus, application process, important dates and pay level for central and state government posts, written in plain language and organised like a manual.Start with Police jobs Browse SSC examsMost read this weekPolice ConstablePoliceCommercial Cum Ticket ClerkRailwaySSC CGLSSCIAS - Civil Services ExamUPSCIBPS PO / Management TraineeBankingNDA and Naval Academy Officer EntryDefenceCTET Paper I and Paper IITeachingIndia Post Gramin Dak SevakPostalDRDO Scientist BDRDOISRO Scientist / Engineer SCISROPSU Engineer through GATEPSUCivil Judge / Judicial ServiceJudiciaryGovernment Junior EngineerTechnical JobsNursing OfficerMedical JobsJunior Assistant / ClerkClerk JobsState Government Assistant / ClerkState GovernmentGovernment Jobs after 10th, 12th, ITI or GraduationOther Government JobsCategory handbooksEach handbook opens in a documentation layout with a sticky sidebar of posts inside that service.01Police JobsState & central police recruitment, constable to inspector grade.Police Constable  |  Police Head Constable  |  Police Sub-Inspector  |  Police Inspector  |  CAPF Assistant Commandant  |  UP Police Constable  |  Bihar Police Constable02Railway JobsRRB and RRC recruitment across technical, non-technical and Level 1 posts.Commercial Cum Ticket Clerk  |  Accounts Clerk Cum Typist  |  Junior Clerk Cum Typist  |  Trains Clerk  |  Chief Commercial Cum Ticket Supervisor  |  Station Master  |  Goods Train Manager  |  Junior Account Assistant Cum Typist  |  Senior Clerk Cum Typist  |  Senior Commercial Cum Tick..."}
-
-## 2026-08-23 10:01:54.989Z click
-- element: {"tag":"div","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Sarkari Naukri ReferenceEvery government exam,documentedstep by step.Eligibility, exam pattern, syllabus, application process, important dates and pay level for central and state government posts, written in plain language and organised like a manual.Start with Police jobs Browse SSC examsMost read this weekPolice ConstablePoliceCommercial Cum Ticket ClerkRailwaySSC CGLSSCIAS - Civil Services ExamUPSCIBPS PO / Management TraineeBankingNDA and Naval Academy Officer EntryDefenceCTET Paper I and Paper IITeachingIndia Post Gramin Dak SevakPostalDRDO Scientist BDRDOISRO Scientist / Engineer SCISROPSU Engineer through GATEPSUCivil Judge / Judicial ServiceJudiciaryGovernment Junior EngineerTechnical JobsNursing OfficerMedical JobsJunior Assistant / ClerkClerk JobsState Government Assistant / ClerkState GovernmentGovernment Jobs after 10th, 12th, ITI or GraduationOther Government Jobs"}
-
-## 2026-08-23 10:01:55.395Z click
-- element: {"tag":"div","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Sarkari Naukri ReferenceEvery government exam,documentedstep by step.Eligibility, exam pattern, syllabus, application process, important dates and pay level for central and state government posts, written in plain language and organised like a manual.Start with Police jobs Browse SSC examsMost read this weekPolice ConstablePoliceCommercial Cum Ticket ClerkRailwaySSC CGLSSCIAS - Civil Services ExamUPSCIBPS PO / Management TraineeBankingNDA and Naval Academy Officer EntryDefenceCTET Paper I and Paper IITeachingIndia Post Gramin Dak SevakPostalDRDO Scientist BDRDOISRO Scientist / Engineer SCISROPSU Engineer through GATEPSUCivil Judge / Judicial ServiceJudiciaryGovernment Junior EngineerTechnical JobsNursing OfficerMedical JobsJunior Assistant / ClerkClerk JobsState Government Assistant / ClerkState GovernmentGovernment Jobs after 10th, 12th, ITI or GraduationOther Government Jobs"}
-
-## 2026-08-23 10:01:58.175Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police"}
-
-## 2026-08-23 10:01:58.177Z navigate
-- url: http://localhost:3000/jobs/police
-- via: pushState
-
-## 2026-08-23 10:01:58.981Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"UPSC"}
-
-## 2026-08-23 10:01:58.981Z navigate
-- url: http://localhost:3000/jobs/upsc
-- via: pushState
-
-## 2026-08-23 10:01:59.682Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police"}
-
-## 2026-08-23 10:01:59.683Z navigate
-- url: http://localhost:3000/jobs/police
-- via: pushState
-
-## 2026-08-23 10:02:00.341Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
-
-## 2026-08-23 10:02:00.342Z navigate
-- url: http://localhost:3000/jobs/railway
-- via: pushState
-
-## 2026-08-23 10:02:00.355Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 10:02:01.136Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police"}
-
-## 2026-08-23 10:02:01.137Z navigate
-- url: http://localhost:3000/jobs/police
-- via: pushState
-
-## 2026-08-23 10:02:01.923Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"UPSC"}
-
-## 2026-08-23 10:02:01.924Z navigate
-- url: http://localhost:3000/jobs/upsc
-- via: pushState
-
-## 2026-08-23 10:02:02.634Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"SSC"}
-
-## 2026-08-23 10:02:02.635Z navigate
-- url: http://localhost:3000/jobs/ssc
-- via: pushState
-
-## 2026-08-23 10:02:03.323Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Banking"}
-
-## 2026-08-23 10:02:03.324Z navigate
-- url: http://localhost:3000/jobs/banking
-- via: pushState
-
-## 2026-08-23 10:02:04.067Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Defence"}
-
-## 2026-08-23 10:02:04.068Z navigate
-- url: http://localhost:3000/jobs/defence
-- via: pushState
-
-## 2026-08-23 10:08:11.030Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
-
-## 2026-08-23 10:08:11.031Z navigate
-- url: http://localhost:3000/jobs/railway
-- via: pushState
-
-## 2026-08-23 10:08:11.040Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 10:08:18.486Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police"}
-
-## 2026-08-23 10:08:18.487Z navigate
-- url: http://localhost:3000/jobs/police
-- via: pushState
-
-## 2026-08-23 10:08:19.148Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"UPSC"}
-
-## 2026-08-23 10:08:19.148Z navigate
-- url: http://localhost:3000/jobs/upsc
-- via: pushState
-
-## 2026-08-23 10:08:19.647Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"SSC"}
-
-## 2026-08-23 10:08:19.649Z navigate
-- url: http://localhost:3000/jobs/ssc
-- via: pushState
-
-## 2026-08-23 10:08:20.067Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Banking"}
-
-## 2026-08-23 10:08:20.067Z navigate
-- url: http://localhost:3000/jobs/banking
-- via: pushState
-
-## 2026-08-23 10:08:20.434Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Teaching"}
-
-## 2026-08-23 10:08:20.435Z navigate
-- url: http://localhost:3000/jobs/teaching
-- via: pushState
-
-## 2026-08-23 10:08:20.848Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Defence"}
-
-## 2026-08-23 10:08:20.849Z navigate
-- url: http://localhost:3000/jobs/defence
-- via: pushState
-
-## 2026-08-23 10:08:21.680Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
-
-## 2026-08-23 10:08:21.681Z navigate
-- url: http://localhost:3000/jobs/railway
-- via: pushState
-
-## 2026-08-23 10:08:21.694Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787470036440:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx?t=1787470036440:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1787470036440:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-23 10:08:24.229Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Home"}
-
-## 2026-08-23 10:08:24.231Z navigate
-- url: http://localhost:3000/
-- via: pushState
-
-## 2026-08-25 10:39:08.178Z load
-- url: http://localhost:3000/
-
-## 2026-08-25 10:39:08.258Z navigate
-- url: http://localhost:3000/
-- via: replaceState
-
-## 2026-08-25 10:39:40.539Z click
-- element: {"tag":"div","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"/RRB NTPC 2024 notification live/SSC CGL Tier 2 admit card released/UPSC CSE prelims answer key published/Delhi Police SI physical test schedule out/State Police Constable 8,200 vacancies/RRB NTPC 2024 notification live/SSC CGL Tier 2 admit card released/UPSC CSE prelims answer key published/Delhi Police SI physical test schedule out/State Police Constable 8,200 vacancies"}
-
-## 2026-08-25 10:39:48.675Z click
-- element: {"tag":"div","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"/RRB NTPC 2024 notification live/SSC CGL Tier 2 admit card released/UPSC CSE prelims answer key published/Delhi Police SI physical test schedule out/State Police Constable 8,200 vacancies/RRB NTPC 2024 notification live/SSC CGL Tier 2 admit card released/UPSC CSE prelims answer key published/Delhi Police SI physical test schedule out/State Police Constable 8,200 vacancies"}
-
-## 2026-08-25 10:39:51.869Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
-
-## 2026-08-25 10:39:51.870Z navigate
-- url: http://localhost:3000/jobs/railway
-- via: pushState
-
-## 2026-08-25 10:39:51.896Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:40:02.979Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Chief Commercial Cum Ticket Supervisor"}
-
-## 2026-08-25 10:40:02.980Z navigate
-- url: http://localhost:3000/jobs/railway/chief-commercial-cum-ticket-supervisor
-- via: pushState
-
-## 2026-08-25 10:40:02.997Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:40:11.582Z click
-- element: {"tag":"article","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Home/Railway/Chief Commercial Cum Ticket SupervisorChief Commercial Cum Ticket SupervisorRRB and RRC recruitment across technical, non-technical and Level 1 posts.Exam: RRB NTPC recruitmentAuthority: Railway Recruitment BoardsJob profile: Supervision of ticketing, passenger services, revenue records and commercial staff at stations or units.Career: Promotion, transfer and service conditions follow the applicable service rules and recruitment notification.This is evergreen post information. No current vacancy, date, fee or active application is claimed here; check the official source for live recruitment.Verify details on the official authority websiteJob OverviewChief Commercial Cum Ticket Supervisors oversee passenger-facing commercial work, ticketing and station commercial operations. The post belongs to the NTPC graduate stream when included in the CEN.Eligibility CriteriaA recognised university degree is typical for the graduate NTPC stream; the current CEN controls age, medical category and other conditions.Exam PatternStageComponentMarks / DurationRecruitment stagesCBT 1, CBT 2 and post-specific typing or aptitude test where prescribed, followed by document verification and railway medical examination.Read the current official notificationSyllabusMathematicsGeneral intelligence and reasoningGeneral awareness, including railway and current affairsApplication Process1Read the current notification on the recruiting authority website before applying.2Complete the authority's registration and application form using certificates that match the required details.3Attend only the stages listed in the current notification and retain the application and admit-card records.4Complete document verification and any applicable medical or skill assessment after shortlisting.Important DatesRecruitment cycleVaries; check the official authority calendar and notificationSalary and BenefitsThe applicable NTPC CEN states the pay level and allowances for Chief Commercial Cum Ticket S..."}
-
-## 2026-08-25 10:40:12.115Z click
-- element: {"tag":"div","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Exam: RRB NTPC recruitmentAuthority: Railway Recruitment BoardsJob profile: Supervision of ticketing, passenger services, revenue records and commercial staff at stations or units.Career: Promotion, transfer and service conditions follow the applicable service rules and recruitment notification.This is evergreen post information. No current vacancy, date, fee or active application is claimed here; check the official source for live recruitment.Verify details on the official authority website"}
-
-## 2026-08-25 10:40:36.795Z click
-- element: {"tag":"button","role":null,"ariaLabel":null,"name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"NTPC - UNDER GRADUATE"}
-
-## 2026-08-25 10:40:36.807Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:40:37.259Z click
-- element: {"tag":"button","role":null,"ariaLabel":null,"name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"NTPC - UNDER GRADUATE"}
-
-## 2026-08-25 10:40:37.269Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:40:43.406Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Commercial Cum Ticket Clerk"}
-
-## 2026-08-25 10:40:43.406Z navigate
-- url: http://localhost:3000/jobs/railway/commercial-cum-ticket-clerk
-- via: pushState
-
-## 2026-08-25 10:40:43.414Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:40:44.091Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Accounts Clerk Cum Typist"}
-
-## 2026-08-25 10:40:44.092Z navigate
-- url: http://localhost:3000/jobs/railway/accounts-clerk-cum-typist
-- via: pushState
-
-## 2026-08-25 10:40:44.105Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:40:44.611Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Junior Clerk Cum Typist"}
-
-## 2026-08-25 10:40:44.612Z navigate
-- url: http://localhost:3000/jobs/railway/junior-clerk-cum-typist
-- via: pushState
-
-## 2026-08-25 10:40:44.623Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:40:45.290Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Accounts Clerk Cum Typist"}
-
-## 2026-08-25 10:40:45.290Z navigate
-- url: http://localhost:3000/jobs/railway/accounts-clerk-cum-typist
-- via: pushState
-
-## 2026-08-25 10:40:45.297Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:40:45.930Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Accounts Clerk Cum Typist"}
-
-## 2026-08-25 10:40:45.931Z navigate
-- url: http://localhost:3000/jobs/railway/accounts-clerk-cum-typist
-- via: replaceState
-
-## 2026-08-25 10:40:45.937Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:40:46.322Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Commercial Cum Ticket Clerk"}
-
-## 2026-08-25 10:40:46.322Z navigate
-- url: http://localhost:3000/jobs/railway/commercial-cum-ticket-clerk
-- via: pushState
-
-## 2026-08-25 10:40:46.327Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:40:46.843Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Accounts Clerk Cum Typist"}
-
-## 2026-08-25 10:40:46.844Z navigate
-- url: http://localhost:3000/jobs/railway/accounts-clerk-cum-typist
-- via: pushState
-
-## 2026-08-25 10:40:46.854Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:40:47.227Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Junior Clerk Cum Typist"}
-
-## 2026-08-25 10:40:47.228Z navigate
-- url: http://localhost:3000/jobs/railway/junior-clerk-cum-typist
-- via: pushState
-
-## 2026-08-25 10:40:47.238Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:40:47.643Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Trains Clerk"}
-
-## 2026-08-25 10:40:47.644Z navigate
-- url: http://localhost:3000/jobs/railway/trains-clerk
-- via: pushState
-
-## 2026-08-25 10:40:47.654Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:40:48.090Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Junior Clerk Cum Typist"}
-
-## 2026-08-25 10:40:48.091Z navigate
-- url: http://localhost:3000/jobs/railway/junior-clerk-cum-typist
-- via: pushState
-
-## 2026-08-25 10:40:48.099Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:40:48.722Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Accounts Clerk Cum Typist"}
-
-## 2026-08-25 10:40:48.722Z navigate
-- url: http://localhost:3000/jobs/railway/accounts-clerk-cum-typist
-- via: pushState
-
-## 2026-08-25 10:40:48.731Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:40:49.195Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Commercial Cum Ticket Clerk"}
-
-## 2026-08-25 10:40:49.195Z navigate
-- url: http://localhost:3000/jobs/railway/commercial-cum-ticket-clerk
-- via: pushState
-
-## 2026-08-25 10:40:49.203Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:40:50.907Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police"}
-
-## 2026-08-25 10:40:50.907Z navigate
-- url: http://localhost:3000/jobs/police
-- via: pushState
-
-## 2026-08-25 10:40:51.730Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"UPSC"}
-
-## 2026-08-25 10:40:51.730Z navigate
-- url: http://localhost:3000/jobs/upsc
-- via: pushState
-
-## 2026-08-25 10:40:52.387Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"SSC"}
-
-## 2026-08-25 10:40:52.388Z navigate
-- url: http://localhost:3000/jobs/ssc
-- via: pushState
-
-## 2026-08-25 10:40:53.068Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Banking"}
-
-## 2026-08-25 10:40:53.068Z navigate
-- url: http://localhost:3000/jobs/banking
-- via: pushState
-
-## 2026-08-25 10:40:53.690Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Defence"}
-
-## 2026-08-25 10:40:53.691Z navigate
-- url: http://localhost:3000/jobs/defence
-- via: pushState
-
-## 2026-08-25 10:40:54.107Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Teaching"}
-
-## 2026-08-25 10:40:54.108Z navigate
-- url: http://localhost:3000/jobs/teaching
-- via: pushState
-
-## 2026-08-25 10:40:54.754Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"PSU"}
-
-## 2026-08-25 10:40:54.754Z navigate
-- url: http://localhost:3000/jobs/psu
-- via: pushState
-
-## 2026-08-25 10:40:55.219Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Postal"}
-
-## 2026-08-25 10:40:55.220Z navigate
-- url: http://localhost:3000/jobs/postal
-- via: pushState
-
-## 2026-08-25 10:40:55.867Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"PSU"}
-
-## 2026-08-25 10:40:55.868Z navigate
-- url: http://localhost:3000/jobs/psu
-- via: pushState
-
-## 2026-08-25 10:40:56.298Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"DRDO"}
-
-## 2026-08-25 10:40:56.298Z navigate
-- url: http://localhost:3000/jobs/drdo
-- via: pushState
-
-## 2026-08-25 10:40:57.038Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"ISRO"}
-
-## 2026-08-25 10:40:57.039Z navigate
-- url: http://localhost:3000/jobs/isro
-- via: pushState
-
-## 2026-08-25 10:40:58.093Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Judiciary"}
-
-## 2026-08-25 10:40:58.093Z navigate
-- url: http://localhost:3000/jobs/judiciary
-- via: pushState
-
-## 2026-08-25 10:41:00.112Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"State Government"}
-
-## 2026-08-25 10:41:00.113Z navigate
-- url: http://localhost:3000/jobs/state-government
-- via: pushState
-
-## 2026-08-25 10:41:00.899Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Technical Jobs"}
-
-## 2026-08-25 10:41:00.899Z navigate
-- url: http://localhost:3000/jobs/technical-jobs
-- via: pushState
-
-## 2026-08-25 10:41:02.267Z click
-- element: {"tag":"article","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Home/Technical Jobs/Government Junior EngineerGovernment Junior EngineerTechnical government opportunities across ITI, diploma, degree and science qualifications.Exam: SSC JE and other engineering recruitmentAuthority: SSC or the department named in the notificationJob profile: Site supervision, quality checks, measurements, maintenance, estimates and contractor coordination.Career: Promotion, transfer and service conditions follow the applicable service rules and recruitment notification.No cycle-specific vacancy, date or fee is stated here. Check the official source for current recruitment information.Verify details on the official authority websiteJob OverviewJunior Engineers supervise works, measurements, maintenance, estimates and technical execution in departments such as CPWD, CWC, MES or other notified organisations.Eligibility CriteriaA diploma or degree in the relevant engineering discipline is commonly required, but the accepted qualification and experience are notification-specific.Civil, electrical and mechanical posts can have separate eligibility and syllabus.Exam PatternStageComponentMarks / DurationSelectionComputer-based examination, technical paper and document verification as specified by the recruiting authority.See the current official notificationSyllabusGeneral intelligence and reasoningGeneral awarenessGeneral engineering: civil, electrical or mechanical according to the postApplication Process1Read the current notification on the recruiting authority website before applying.2Complete the authority's registration and application form using certificates that match the required details.3Attend only the stages listed in the current notification and retain the application and admit-card records.4Complete document verification and any applicable medical or skill assessment after shortlisting.Important DatesRecruitment cycleVaries; check the official authority calendar and notificationSalary and BenefitsPay level and department allowances follow t..."}
-
-## 2026-08-25 10:41:02.975Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Medical Jobs"}
-
-## 2026-08-25 10:41:02.976Z navigate
-- url: http://localhost:3000/jobs/medical-jobs
-- via: pushState
-
-## 2026-08-25 10:41:03.619Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Clerk Jobs"}
-
-## 2026-08-25 10:41:03.620Z navigate
-- url: http://localhost:3000/jobs/clerk-jobs
-- via: pushState
-
-## 2026-08-25 10:41:04.164Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Other Government Jobs"}
-
-## 2026-08-25 10:41:04.164Z navigate
-- url: http://localhost:3000/jobs/other-government-jobs
-- via: pushState
-
-## 2026-08-25 10:41:07.252Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
-
-## 2026-08-25 10:41:07.253Z navigate
-- url: http://localhost:3000/jobs/railway
-- via: pushState
-
-## 2026-08-25 10:41:07.263Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:41:07.852Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police"}
-
-## 2026-08-25 10:41:07.853Z navigate
-- url: http://localhost:3000/jobs/police
-- via: pushState
-
-## 2026-08-25 10:41:08.636Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"UPSC"}
-
-## 2026-08-25 10:41:08.637Z navigate
-- url: http://localhost:3000/jobs/upsc
-- via: pushState
-
-## 2026-08-25 10:41:09.490Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"SSC"}
-
-## 2026-08-25 10:41:09.491Z navigate
-- url: http://localhost:3000/jobs/ssc
-- via: pushState
-
-## 2026-08-25 10:41:10.290Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Banking"}
-
-## 2026-08-25 10:41:10.291Z navigate
-- url: http://localhost:3000/jobs/banking
-- via: pushState
-
-## 2026-08-25 10:41:11.043Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Defence"}
-
-## 2026-08-25 10:41:11.043Z navigate
-- url: http://localhost:3000/jobs/defence
-- via: pushState
-
-## 2026-08-25 10:41:13.714Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Teaching"}
-
-## 2026-08-25 10:41:13.715Z navigate
-- url: http://localhost:3000/jobs/teaching
-- via: pushState
-
-## 2026-08-25 10:41:14.493Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Postal"}
-
-## 2026-08-25 10:41:14.494Z navigate
-- url: http://localhost:3000/jobs/postal
-- via: pushState
-
-## 2026-08-25 10:41:15.564Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"PSU"}
-
-## 2026-08-25 10:41:15.564Z navigate
-- url: http://localhost:3000/jobs/psu
-- via: pushState
-
-## 2026-08-25 10:41:16.683Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Postal"}
-
-## 2026-08-25 10:41:16.684Z navigate
-- url: http://localhost:3000/jobs/postal
-- via: pushState
-
-## 2026-08-25 10:41:17.251Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Teaching"}
-
-## 2026-08-25 10:41:17.251Z navigate
-- url: http://localhost:3000/jobs/teaching
-- via: pushState
-
-## 2026-08-25 10:41:17.980Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Defence"}
-
-## 2026-08-25 10:41:17.981Z navigate
-- url: http://localhost:3000/jobs/defence
-- via: pushState
-
-## 2026-08-25 10:41:18.828Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Postal"}
-
-## 2026-08-25 10:41:18.829Z navigate
-- url: http://localhost:3000/jobs/postal
-- via: pushState
-
-## 2026-08-25 10:41:19.676Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Defence"}
-
-## 2026-08-25 10:41:19.677Z navigate
-- url: http://localhost:3000/jobs/defence
-- via: pushState
-
-## 2026-08-25 10:41:20.361Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Teaching"}
-
-## 2026-08-25 10:41:20.362Z navigate
-- url: http://localhost:3000/jobs/teaching
-- via: pushState
-
-## 2026-08-25 10:41:21.306Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"PSU"}
-
-## 2026-08-25 10:41:21.307Z navigate
-- url: http://localhost:3000/jobs/psu
-- via: pushState
-
-## 2026-08-25 10:41:22.068Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"DRDO"}
-
-## 2026-08-25 10:41:22.068Z navigate
-- url: http://localhost:3000/jobs/drdo
-- via: pushState
-
-## 2026-08-25 10:41:22.660Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"ISRO"}
-
-## 2026-08-25 10:41:22.660Z navigate
-- url: http://localhost:3000/jobs/isro
-- via: pushState
-
-## 2026-08-25 10:41:23.252Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Judiciary"}
-
-## 2026-08-25 10:41:23.253Z navigate
-- url: http://localhost:3000/jobs/judiciary
-- via: pushState
-
-## 2026-08-25 10:41:24.051Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"State Government"}
-
-## 2026-08-25 10:41:24.052Z navigate
-- url: http://localhost:3000/jobs/state-government
-- via: pushState
-
-## 2026-08-25 10:41:24.924Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Technical Jobs"}
-
-## 2026-08-25 10:41:24.925Z navigate
-- url: http://localhost:3000/jobs/technical-jobs
-- via: pushState
-
-## 2026-08-25 10:41:26.877Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Medical Jobs"}
-
-## 2026-08-25 10:41:26.878Z navigate
-- url: http://localhost:3000/jobs/medical-jobs
-- via: pushState
-
-## 2026-08-25 10:41:27.620Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Clerk Jobs"}
-
-## 2026-08-25 10:41:27.620Z navigate
-- url: http://localhost:3000/jobs/clerk-jobs
-- via: pushState
-
-## 2026-08-25 10:41:28.244Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Other Government Jobs"}
-
-## 2026-08-25 10:41:28.244Z navigate
-- url: http://localhost:3000/jobs/other-government-jobs
-- via: pushState
-
-## 2026-08-25 10:41:30.244Z click
-- element: {"tag":"html","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"\n\t\timport { injectIntoGlobalHook } from \"/@react-refresh\";\ninjectIntoGlobalHook(window);\nwindow.$RefreshReg$ = () => {};\nwindow.$RefreshSig$ = () => (type) => type;\n\n\t\t\n\n\t\t\n\t\t\n\t\t\n\t\t\n\t\tGovernment Jobs after 10th, 12th, ITI or Graduation - Other Government Jobs Government Jobs | RojgarPath\n\t\tconst SITE_PAGES_ENDPOINT = '/__horizons/site-pages';\n\nconst OUTGOING_SITE_PAGES_MESSAGE = 'sitePages';\nconst INCOMING_REQUEST_SITE_PAGES_MESSAGE = 'request-site-pages';\n\nconst ALLOWED_PARENT_ORIGINS = [\n\t'https://horizons.hostinger.com',\n\t'https://horizons.hostinger.dev',\n\t'https://horizons-frontend-local.hostinger.dev',\n\t'http://localhost:4000',\n];\n\nfunction postSitePages(pages) {\n\tlet parentOrigin = window.location.ancestorOrigins?.[0];\n\tif (!parentOrigin && document.referrer) {\n\t\ttry {\n\t\t\tparentOrigin = new URL(document.referrer).origin;\n\t\t} catch {}\n\t}\n\tif (parentOrigin && ALLOWED_PARENT_ORIGINS.includes(parentOrigin)) {\n\t\twindow.parent.postMessage({ type: OUTGOING_SITE_PAGES_MESSAGE, payload: { pages } }, parentOrigin);\n\t}\n}\n\nasync function sendSitePagesToParent() {\n\tif (window.self === window.top) {\n\t\treturn;\n\t}\n\n\ttry {\n\t\tconst response = await fetch(SITE_PAGES_ENDPOINT);\n\t\tif (!response.ok) {\n\t\t\tthrow new Error(`HTTP ${response.status}`);\n\t\t}\n\t\tpostSitePages(await response.json());\n\t} catch (error) {\n\t\tconsole.error('[site-pages] Failed to send site pages to parent:', error);\n\t}\n}\n\nif (window.self !== window.top) {\n\twindow.addEventListener('load', sendSitePagesToParent);\n\twindow.addEventListener('message', (event) => {\n\t\tif (event.data?.type === INCOMING_REQUEST_SITE_PAGES_MESSAGE) {\n\t\t\tsendSitePagesToParent();\n\t\t}\n\t});\n}\n\n\t\t\n\t#root[data-edit-mode-enabled=\"true\"] [data-edit-id],\n\t#root[data-edit-mode-enabled=\"true\"] [data-edit-assisted-id] {\n\t\tcursor: default !important;\n\t\toverflow-wrap: anywhere;\n\t}\n\t#root[data-edit-mode-enabled=\"true\"] [data-edit-id][contenteditable=\"true\"],\n\t#root[data-edit-mode-enabled=\"true\"] [data-edit-assisted-id][contenteditable=\"true\"] {\n\t\toutline..."}
-
-## 2026-08-25 10:41:31.028Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Technical Jobs"}
-
-## 2026-08-25 10:41:31.029Z navigate
-- url: http://localhost:3000/jobs/technical-jobs
-- via: pushState
-
-## 2026-08-25 10:41:31.813Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Medical Jobs"}
-
-## 2026-08-25 10:41:31.813Z navigate
-- url: http://localhost:3000/jobs/medical-jobs
-- via: pushState
-
-## 2026-08-25 10:41:35.092Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
-
-## 2026-08-25 10:41:35.092Z navigate
-- url: http://localhost:3000/jobs/railway
-- via: pushState
-
-## 2026-08-25 10:41:35.099Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:42:23.484Z click
-- element: {"tag":"aside","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway TutorialNTPC - UNDER GRADUATECommercial Cum Ticket ClerkAccounts Clerk Cum TypistJunior Clerk Cum TypistTrains ClerkNTPC - GRADUATEChief Commercial Cum Ticket SupervisorStation MasterGoods Train ManagerJunior Account Assistant Cum TypistSenior Clerk Cum TypistSenior Commercial Cum Ticket ClerkTECHNICAL & ENGINEERINGAssistant Loco Pilot (ALP)TechnicianJunior Engineer (JE)Depot Material Superintendent (DMS)Chemical & Metallurgical Assistant (CMA)Chemical SupervisorMetallurgical SupervisorJUNIOR ENGINEER - SPECIALIZATIONSJE CivilJE P-WayJE WorksJE ElectricalJE MechanicalJE SignalJE TelecommunicationJE S&TJE Track MachineJE Carriage & WagonJE DieselJE WorkshopOther JE DisciplinesLEVEL-1 / GROUP-DTrack Maintainer Grade IVPointsmanAssistant P-WayAssistant BridgeAssistant Track MachineAssistant C&WAssistant Loco ShedAssistant OperationsAssistant TL & ACAssistant Signal & TelecomOther Assistant PostsSECTION CONTROLLERSection ControllerRPFRPF ConstableRPF Sub Inspector (SI)PARAMEDICALNursing SuperintendentPharmacistHealth & Malaria InspectorLaboratory AssistantRadiographer / X-Ray TechnicianECG TechnicianDialysis TechnicianDieticianPhysiotherapistDental HygienistOccupational TherapistAudiologist & Speech TherapistOther Paramedical PostsMINISTERIAL & ISOLATED CATEGORIESJunior Translator / Hindi TranslatorSenior Publicity InspectorStaff & Welfare InspectorChief Law AssistantLibrarianPrimary TeacherTrained Graduate Teacher (TGT)Post Graduate Teacher (PGT)Physical Training InstructorMusic TeacherJunior StenographerSenior StenographerLaboratory AssistantOther Isolated PostsAPPRENTICE / RRCRRC ApprenticeAct ApprenticeTrade ApprenticeSPECIAL RECRUITMENTSports QuotaScouts & Guides QuotaCultural QuotaOther Special Recruitment"}
-
-## 2026-08-25 10:42:25.172Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police"}
-
-## 2026-08-25 10:42:25.172Z navigate
-- url: http://localhost:3000/jobs/police
-- via: pushState
-
-## 2026-08-25 10:42:25.869Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"UPSC"}
-
-## 2026-08-25 10:42:25.869Z navigate
-- url: http://localhost:3000/jobs/upsc
-- via: pushState
-
-## 2026-08-25 10:42:26.394Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"SSC"}
-
-## 2026-08-25 10:42:26.395Z navigate
-- url: http://localhost:3000/jobs/ssc
-- via: pushState
-
-## 2026-08-25 10:42:27.011Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Banking"}
-
-## 2026-08-25 10:42:27.011Z navigate
-- url: http://localhost:3000/jobs/banking
-- via: pushState
-
-## 2026-08-25 10:42:27.467Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Defence"}
-
-## 2026-08-25 10:42:27.467Z navigate
-- url: http://localhost:3000/jobs/defence
-- via: pushState
-
-## 2026-08-25 10:42:27.914Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Teaching"}
-
-## 2026-08-25 10:42:27.915Z navigate
-- url: http://localhost:3000/jobs/teaching
-- via: pushState
-
-## 2026-08-25 10:42:28.339Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Defence"}
-
-## 2026-08-25 10:42:28.339Z navigate
-- url: http://localhost:3000/jobs/defence
-- via: pushState
-
-## 2026-08-25 10:42:28.716Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Banking"}
-
-## 2026-08-25 10:42:28.716Z navigate
-- url: http://localhost:3000/jobs/banking
-- via: pushState
-
-## 2026-08-25 10:42:29.130Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"SSC"}
-
-## 2026-08-25 10:42:29.130Z navigate
-- url: http://localhost:3000/jobs/ssc
-- via: pushState
-
-## 2026-08-25 10:42:29.523Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"UPSC"}
-
-## 2026-08-25 10:42:29.524Z navigate
-- url: http://localhost:3000/jobs/upsc
-- via: pushState
-
-## 2026-08-25 10:42:29.979Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police"}
-
-## 2026-08-25 10:42:29.979Z navigate
-- url: http://localhost:3000/jobs/police
-- via: pushState
-
-## 2026-08-25 10:42:30.362Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
-
-## 2026-08-25 10:42:30.363Z navigate
-- url: http://localhost:3000/jobs/railway
-- via: pushState
-
-## 2026-08-25 10:42:30.370Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:42:36.395Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"UPSC"}
-
-## 2026-08-25 10:42:36.395Z navigate
-- url: http://localhost:3000/jobs/upsc
-- via: pushState
-
-## 2026-08-25 10:42:37.140Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Banking"}
-
-## 2026-08-25 10:42:37.141Z navigate
-- url: http://localhost:3000/jobs/banking
-- via: pushState
-
-## 2026-08-25 10:42:37.692Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Banking"}
-
-## 2026-08-25 10:42:37.693Z navigate
-- url: http://localhost:3000/jobs/banking
-- via: replaceState
-
-## 2026-08-25 10:42:38.020Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Defence"}
-
-## 2026-08-25 10:42:38.020Z navigate
-- url: http://localhost:3000/jobs/defence
-- via: pushState
-
-## 2026-08-25 10:42:38.613Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Teaching"}
-
-## 2026-08-25 10:42:38.613Z navigate
-- url: http://localhost:3000/jobs/teaching
-- via: pushState
-
-## 2026-08-25 10:43:10.142Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Postal"}
-
-## 2026-08-25 10:43:10.142Z navigate
-- url: http://localhost:3000/jobs/postal
-- via: pushState
-
-## 2026-08-25 10:43:11.635Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
-
-## 2026-08-25 10:43:11.636Z navigate
-- url: http://localhost:3000/jobs/railway
-- via: pushState
-
-## 2026-08-25 10:43:11.648Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:43:13.116Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police"}
-
-## 2026-08-25 10:43:13.117Z navigate
-- url: http://localhost:3000/jobs/police
-- via: pushState
-
-## 2026-08-25 10:43:13.868Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
-
-## 2026-08-25 10:43:13.869Z navigate
-- url: http://localhost:3000/jobs/railway
-- via: pushState
-
-## 2026-08-25 10:43:13.880Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:43:14.962Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Accounts Clerk Cum Typist"}
-
-## 2026-08-25 10:43:14.963Z navigate
-- url: http://localhost:3000/jobs/railway/accounts-clerk-cum-typist
-- via: pushState
-
-## 2026-08-25 10:43:14.968Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:43:15.458Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Commercial Cum Ticket Clerk"}
-
-## 2026-08-25 10:43:15.459Z navigate
-- url: http://localhost:3000/jobs/railway/commercial-cum-ticket-clerk
-- via: pushState
-
-## 2026-08-25 10:43:15.467Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:43:15.916Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Accounts Clerk Cum Typist"}
-
-## 2026-08-25 10:43:15.917Z navigate
-- url: http://localhost:3000/jobs/railway/accounts-clerk-cum-typist
-- via: pushState
-
-## 2026-08-25 10:43:15.926Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:43:16.451Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Commercial Cum Ticket Clerk"}
-
-## 2026-08-25 10:43:16.452Z navigate
-- url: http://localhost:3000/jobs/railway/commercial-cum-ticket-clerk
-- via: pushState
-
-## 2026-08-25 10:43:16.461Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:43:18.802Z click
-- element: {"tag":"article","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Home/Railway/Commercial Cum Ticket ClerkCommercial Cum Ticket ClerkRRB and RRC recruitment across technical, non-technical and Level 1 posts.Exam: RRB NTPC recruitmentAuthority: Railway Recruitment BoardsJob profile: Ticket issue and checking support, passenger guidance, cash and commercial records under station procedures.Career: Promotion, transfer and service conditions follow the applicable service rules and recruitment notification.This is evergreen post information. No current vacancy, date, fee or active application is claimed here; check the official source for live recruitment.Verify details on the official authority websiteJob OverviewCommercial Cum Ticket Clerks support passenger ticketing and commercial work at railway stations. The post is part of the NTPC undergraduate stream when included in the applicable CEN.Eligibility CriteriaA recognised 12th-standard qualification is typical for the undergraduate NTPC stream; the current CEN controls marks, age, medical standard and post availability.Exam PatternStageComponentMarks / DurationRecruitment stagesCBT 1, CBT 2 and post-specific typing or aptitude test where prescribed, followed by document verification and railway medical examination.Read the current official notificationSyllabusMathematicsGeneral intelligence and reasoningGeneral awareness, including railway and current affairsApplication Process1Read the current notification on the recruiting authority website before applying.2Complete the authority's registration and application form using certificates that match the required details.3Attend only the stages listed in the current notification and retain the application and admit-card records.4Complete document verification and any applicable medical or skill assessment after shortlisting.Important DatesRecruitment cycleVaries; check the official authority calendar and notificationSalary and BenefitsThe applicable NTPC CEN states the pay level and allowances for Commercial Cum Ticket Clerk.Previous ..."}
-
-## 2026-08-25 10:43:21.115Z click
-- element: {"tag":"h1","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Commercial Cum Ticket Clerk"}
-
-## 2026-08-25 10:43:22.947Z click
-- element: {"tag":"article","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Home/Railway/Commercial Cum Ticket ClerkCommercial Cum Ticket ClerkRRB and RRC recruitment across technical, non-technical and Level 1 posts.Exam: RRB NTPC recruitmentAuthority: Railway Recruitment BoardsJob profile: Ticket issue and checking support, passenger guidance, cash and commercial records under station procedures.Career: Promotion, transfer and service conditions follow the applicable service rules and recruitment notification.This is evergreen post information. No current vacancy, date, fee or active application is claimed here; check the official source for live recruitment.Verify details on the official authority websiteJob OverviewCommercial Cum Ticket Clerks support passenger ticketing and commercial work at railway stations. The post is part of the NTPC undergraduate stream when included in the applicable CEN.Eligibility CriteriaA recognised 12th-standard qualification is typical for the undergraduate NTPC stream; the current CEN controls marks, age, medical standard and post availability.Exam PatternStageComponentMarks / DurationRecruitment stagesCBT 1, CBT 2 and post-specific typing or aptitude test where prescribed, followed by document verification and railway medical examination.Read the current official notificationSyllabusMathematicsGeneral intelligence and reasoningGeneral awareness, including railway and current affairsApplication Process1Read the current notification on the recruiting authority website before applying.2Complete the authority's registration and application form using certificates that match the required details.3Attend only the stages listed in the current notification and retain the application and admit-card records.4Complete document verification and any applicable medical or skill assessment after shortlisting.Important DatesRecruitment cycleVaries; check the official authority calendar and notificationSalary and BenefitsThe applicable NTPC CEN states the pay level and allowances for Commercial Cum Ticket Clerk.Previous ..."}
-
-## 2026-08-25 10:43:33.308Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Accounts Clerk Cum Typist"}
-
-## 2026-08-25 10:43:33.309Z navigate
-- url: http://localhost:3000/jobs/railway/accounts-clerk-cum-typist
-- via: pushState
-
-## 2026-08-25 10:43:33.314Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:43:33.906Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Junior Clerk Cum Typist"}
-
-## 2026-08-25 10:43:33.907Z navigate
-- url: http://localhost:3000/jobs/railway/junior-clerk-cum-typist
-- via: pushState
-
-## 2026-08-25 10:43:33.913Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:43:34.434Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Accounts Clerk Cum Typist"}
-
-## 2026-08-25 10:43:34.435Z navigate
-- url: http://localhost:3000/jobs/railway/accounts-clerk-cum-typist
-- via: pushState
-
-## 2026-08-25 10:43:34.441Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:43:34.995Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Junior Clerk Cum Typist"}
-
-## 2026-08-25 10:43:34.995Z navigate
-- url: http://localhost:3000/jobs/railway/junior-clerk-cum-typist
-- via: pushState
-
-## 2026-08-25 10:43:35.002Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:43:35.515Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Trains Clerk"}
-
-## 2026-08-25 10:43:35.515Z navigate
-- url: http://localhost:3000/jobs/railway/trains-clerk
-- via: pushState
-
-## 2026-08-25 10:43:35.522Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:43:36.043Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Junior Clerk Cum Typist"}
-
-## 2026-08-25 10:43:36.043Z navigate
-- url: http://localhost:3000/jobs/railway/junior-clerk-cum-typist
-- via: pushState
-
-## 2026-08-25 10:43:36.049Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:43:36.740Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Accounts Clerk Cum Typist"}
-
-## 2026-08-25 10:43:36.740Z navigate
-- url: http://localhost:3000/jobs/railway/accounts-clerk-cum-typist
-- via: pushState
-
-## 2026-08-25 10:43:36.750Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:43:37.204Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Commercial Cum Ticket Clerk"}
-
-## 2026-08-25 10:43:37.205Z navigate
-- url: http://localhost:3000/jobs/railway/commercial-cum-ticket-clerk
-- via: pushState
-
-## 2026-08-25 10:43:37.214Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:43:37.707Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Accounts Clerk Cum Typist"}
-
-## 2026-08-25 10:43:37.708Z navigate
-- url: http://localhost:3000/jobs/railway/accounts-clerk-cum-typist
-- via: pushState
-
-## 2026-08-25 10:43:37.717Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:43:38.314Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Junior Clerk Cum Typist"}
-
-## 2026-08-25 10:43:38.315Z navigate
-- url: http://localhost:3000/jobs/railway/junior-clerk-cum-typist
-- via: pushState
-
-## 2026-08-25 10:43:38.319Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:43:38.971Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Trains Clerk"}
-
-## 2026-08-25 10:43:38.972Z navigate
-- url: http://localhost:3000/jobs/railway/trains-clerk
-- via: pushState
-
-## 2026-08-25 10:43:38.981Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:43:39.706Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Chief Commercial Cum Ticket Supervisor"}
-
-## 2026-08-25 10:43:39.707Z navigate
-- url: http://localhost:3000/jobs/railway/chief-commercial-cum-ticket-supervisor
-- via: pushState
-
-## 2026-08-25 10:43:39.712Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:43:40.667Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Station Master"}
-
-## 2026-08-25 10:43:40.668Z navigate
-- url: http://localhost:3000/jobs/railway/station-master
-- via: pushState
-
-## 2026-08-25 10:43:40.677Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:43:45.027Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Station Master"}
-
-## 2026-08-25 10:43:45.028Z navigate
-- url: http://localhost:3000/jobs/railway/station-master
-- via: replaceState
-
-## 2026-08-25 10:43:45.037Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:43:45.860Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Goods Train Manager"}
-
-## 2026-08-25 10:43:45.861Z navigate
-- url: http://localhost:3000/jobs/railway/goods-train-manager
-- via: pushState
-
-## 2026-08-25 10:43:45.871Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:43:47.221Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Junior Account Assistant Cum Typist"}
-
-## 2026-08-25 10:43:47.222Z navigate
-- url: http://localhost:3000/jobs/railway/junior-account-assistant-cum-typist
-- via: pushState
-
-## 2026-08-25 10:43:47.231Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:43:47.794Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Senior Clerk Cum Typist"}
-
-## 2026-08-25 10:43:47.795Z navigate
-- url: http://localhost:3000/jobs/railway/senior-clerk-cum-typist
-- via: pushState
-
-## 2026-08-25 10:43:47.804Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:43:48.523Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Senior Commercial Cum Ticket Clerk"}
-
-## 2026-08-25 10:43:48.524Z navigate
-- url: http://localhost:3000/jobs/railway/senior-commercial-cum-ticket-clerk
-- via: pushState
-
-## 2026-08-25 10:43:48.533Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:43:51.290Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Assistant Loco Pilot (ALP)"}
-
-## 2026-08-25 10:43:51.291Z navigate
-- url: http://localhost:3000/jobs/railway/assistant-loco-pilot-alp
-- via: pushState
-
-## 2026-08-25 10:43:51.295Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:43:52.338Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Technician"}
-
-## 2026-08-25 10:43:52.338Z navigate
-- url: http://localhost:3000/jobs/railway/technician
-- via: pushState
-
-## 2026-08-25 10:43:52.341Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:43:52.810Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Junior Engineer (JE)"}
-
-## 2026-08-25 10:43:52.811Z navigate
-- url: http://localhost:3000/jobs/railway/junior-engineer-je
-- via: pushState
-
-## 2026-08-25 10:43:52.820Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:43:53.667Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Depot Material Superintendent (DMS)"}
-
-## 2026-08-25 10:43:53.668Z navigate
-- url: http://localhost:3000/jobs/railway/depot-material-superintendent-dms
-- via: pushState
-
-## 2026-08-25 10:43:53.677Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
-        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
-        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
-        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
-        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
-        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
-        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
-        at App
-
-## 2026-08-25 10:43:54.466Z click
-- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Chemical & Metallurgical Assistant (CMA)"}
-
-## 2026-08-25 10:43:54.467Z navigate
-- url: http://localhost:3000/jobs/railway/chemical-metallurgical-assistant-cma
-- via: pushState
-
-## 2026-08-25 10:43:54.472Z console.error
-- text: 
-    Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Laboratory Assistant 
-        at div
-        at div
-        at section
-        at Section (http://localhost:3000/src/pages/CategoryPage.jsx:11:3)
-        at div
-        at article
-        at div
-        at main
-        at div
-        at SiteChrome (http://localhost:3000/src/components/SiteChrome.jsx:6:38)
+ttp://localhost:3000/src/components/SiteChrome.jsx:6:38)
         at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx:70:7)
         at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
         at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
@@ -6755,4 +2378,1503 @@
 
 ## 2026-09-02 05:17:14.214Z click
 - element: {"tag":"button","role":null,"ariaLabel":"Open website menu","name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Menu"}
+
+## 2026-09-02 05:20:22.889Z load
+- url: http://localhost:3000/jobs/railway
+
+## 2026-09-02 05:20:26.169Z load
+- url: http://localhost:3000/jobs/railway
+
+## 2026-09-02 05:20:31.752Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police"}
+
+## 2026-09-02 05:20:31.753Z navigate
+- url: http://localhost:3000/jobs/police
+- via: pushState
+
+## 2026-09-02 05:20:32.413Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"UPSC"}
+
+## 2026-09-02 05:20:32.414Z navigate
+- url: http://localhost:3000/jobs/upsc
+- via: pushState
+
+## 2026-09-02 05:20:33.078Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"SSC"}
+
+## 2026-09-02 05:20:33.079Z navigate
+- url: http://localhost:3000/jobs/ssc
+- via: pushState
+
+## 2026-09-02 05:20:33.612Z click
+- element: {"tag":"span","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Banking"}
+
+## 2026-09-02 05:20:35.787Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
+
+## 2026-09-02 05:20:35.787Z navigate
+- url: http://localhost:3000/jobs/railway
+- via: pushState
+
+## 2026-09-02 05:20:40.255Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Commercial Cum Ticket Clerk"}
+
+## 2026-09-02 05:20:40.255Z navigate
+- url: http://localhost:3000/jobs/railway/commercial-cum-ticket-clerk
+- via: pushState
+
+## 2026-09-02 05:20:41.015Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Accounts Clerk Cum Typist"}
+
+## 2026-09-02 05:20:41.015Z navigate
+- url: http://localhost:3000/jobs/railway/accounts-clerk-cum-typist
+- via: pushState
+
+## 2026-09-02 05:20:42.963Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Junior Clerk Cum Typist"}
+
+## 2026-09-02 05:20:42.964Z navigate
+- url: http://localhost:3000/jobs/railway/junior-clerk-cum-typist
+- via: pushState
+
+## 2026-09-02 05:22:04.946Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Commercial Cum Ticket Clerk"}
+
+## 2026-09-02 05:22:04.947Z navigate
+- url: http://localhost:3000/jobs/railway/commercial-cum-ticket-clerk
+- via: pushState
+
+## 2026-09-02 05:22:06.459Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Accounts Clerk Cum Typist"}
+
+## 2026-09-02 05:22:06.460Z navigate
+- url: http://localhost:3000/jobs/railway/accounts-clerk-cum-typist
+- via: pushState
+
+## 2026-09-02 05:22:09.582Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"RRB NTPC"}
+
+## 2026-09-02 05:22:09.583Z navigate
+- url: http://localhost:3000/jobs/railway/rrb-ntpc
+- via: pushState
+
+## 2026-09-02 05:30:52.541Z console.error
+- text: 
+    [vite] ReferenceError: Cannot access 'slugify' before initialization
+        at makeLightweightPost (http://localhost:3000/src/data/jobs.js?t=1788327052495:61:9)
+        at http://localhost:3000/src/data/jobs.js?t=1788327052495:78:5
+
+## 2026-09-02 05:30:52.541Z console.error
+- text: [vite] Failed to reload /src/pages/HomePage.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+
+## 2026-09-02 05:30:52.542Z console.error
+- text: 
+    [vite] ReferenceError: Cannot access 'slugify' before initialization
+        at makeLightweightPost (http://localhost:3000/src/data/jobs.js?t=1788327052495:61:9)
+        at http://localhost:3000/src/data/jobs.js?t=1788327052495:78:5
+
+## 2026-09-02 05:30:52.542Z console.error
+- text: [vite] Failed to reload /src/components/SiteFooter.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+
+## 2026-09-02 05:30:52.542Z console.error
+- text: 
+    [vite] ReferenceError: Cannot access 'slugify' before initialization
+        at makeLightweightPost (http://localhost:3000/src/data/jobs.js?t=1788327052495:61:9)
+        at http://localhost:3000/src/data/jobs.js?t=1788327052495:78:5
+
+## 2026-09-02 05:30:52.542Z console.error
+- text: [vite] Failed to reload /src/components/CategoryNav.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+
+## 2026-09-02 05:30:52.542Z console.error
+- text: 
+    [vite] ReferenceError: Cannot access 'slugify' before initialization
+        at makeLightweightPost (http://localhost:3000/src/data/jobs.js?t=1788327052495:61:9)
+        at http://localhost:3000/src/data/jobs.js?t=1788327052495:78:5
+
+## 2026-09-02 05:30:52.542Z console.error
+- text: [vite] Failed to reload /src/pages/CategoryPage.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+
+## 2026-09-02 05:30:52.542Z console.error
+- text: 
+    [vite] ReferenceError: Cannot access 'slugify' before initialization
+        at makeLightweightPost (http://localhost:3000/src/data/jobs.js?t=1788327052495:61:9)
+        at http://localhost:3000/src/data/jobs.js?t=1788327052495:78:5
+
+## 2026-09-02 05:30:52.542Z console.error
+- text: [vite] Failed to reload /src/components/TopHeader.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+
+## 2026-09-02 05:32:02.905Z console.error
+- text: [vite] SyntaxError: The requested module '/src/data/jobs.js?t=1788327122770' does not provide an export named 'slugify'
+
+## 2026-09-02 05:32:02.905Z console.error
+- text: [vite] Failed to reload /src/components/TopHeader.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+
+## 2026-09-02 05:32:02.905Z console.error
+- text: [vite] SyntaxError: The requested module '/src/data/jobs.js?t=1788327122770' does not provide an export named 'slugify'
+
+## 2026-09-02 05:32:02.905Z console.error
+- text: [vite] Failed to reload /src/pages/HomePage.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+
+## 2026-09-02 05:32:02.905Z console.error
+- text: [vite] SyntaxError: The requested module '/src/data/jobs.js?t=1788327122770' does not provide an export named 'slugify'
+
+## 2026-09-02 05:32:02.905Z console.error
+- text: [vite] Failed to reload /src/pages/CategoryPage.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+
+## 2026-09-02 05:32:02.905Z console.error
+- text: [vite] SyntaxError: The requested module '/src/data/jobs.js?t=1788327122770' does not provide an export named 'slugify'
+
+## 2026-09-02 05:32:02.905Z console.error
+- text: [vite] Failed to reload /src/components/CategoryNav.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+
+## 2026-09-02 05:32:02.909Z console.error
+- text: [vite] SyntaxError: The requested module '/src/data/jobs.js?t=1788327122770' does not provide an export named 'slugify'
+
+## 2026-09-02 05:32:02.909Z console.error
+- text: [vite] Failed to reload /src/pages/CategoryPage.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+
+## 2026-09-02 05:32:27.671Z window.error
+- message: Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+- source: http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327147449
+- line: 956
+- col: 72
+- stack: 
+    TypeError: Cannot read properties of undefined (reading 'map')
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327147449:956:72)
+        at renderWithHooks (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:11596:26)
+        at updateFunctionComponent (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:14630:28)
+        at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:15972:22)
+        at HTMLUnknownElement.callCallback2 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3680:22)
+        at Object.invokeGuardedCallbackDev (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3705:24)
+        at invokeGuardedCallback (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3739:39)
+        at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19818:15)
+        at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19251:20)
+        at workLoopSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19190:13)
+
+## 2026-09-02 05:32:27.672Z window.error
+- message: Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+- source: http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327147449
+- line: 956
+- col: 72
+- stack: 
+    TypeError: Cannot read properties of undefined (reading 'map')
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327147449:956:72)
+        at renderWithHooks (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:11596:26)
+        at updateFunctionComponent (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:14630:28)
+        at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:15972:22)
+        at HTMLUnknownElement.callCallback2 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3680:22)
+        at Object.invokeGuardedCallbackDev (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3705:24)
+        at invokeGuardedCallback (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3739:39)
+        at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19818:15)
+        at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19251:20)
+        at workLoopSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19190:13)
+
+## 2026-09-02 05:32:27.672Z console.error
+- text: 
+    The above error occurred in the <CategoryPage> component:
+    
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327147449:230:7)
+        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
+        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
+        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
+        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
+        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
+        at App
+    
+    Consider adding an error boundary to your tree to customize error handling behavior.
+    Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+
+## 2026-09-02 05:32:27.673Z window.error
+- message: Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+- source: http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef
+- line: 19466
+- col: 13
+- stack: 
+    TypeError: Cannot read properties of undefined (reading 'map')
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327147449:956:72)
+        at renderWithHooks (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:11596:26)
+        at updateFunctionComponent (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:14630:28)
+        at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:15972:22)
+        at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19806:22)
+        at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19251:20)
+        at workLoopSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19190:13)
+        at renderRootSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19169:15)
+        at recoverFromConcurrentError (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18786:28)
+        at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18734:30)
+
+## 2026-09-02 05:32:28.649Z root.empty
+- url: http://localhost:3000/jobs/railway/rrb-ntpc
+
+## 2026-09-02 05:33:05.658Z window.error
+- message: Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+- source: http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185396
+- line: 956
+- col: 72
+- stack: 
+    TypeError: Cannot read properties of undefined (reading 'map')
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185396:956:72)
+        at renderWithHooks (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:11596:26)
+        at updateFunctionComponent (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:14630:28)
+        at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:15972:22)
+        at HTMLUnknownElement.callCallback2 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3680:22)
+        at Object.invokeGuardedCallbackDev (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3705:24)
+        at invokeGuardedCallback (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3739:39)
+        at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19818:15)
+        at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19251:20)
+        at workLoopSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19190:13)
+
+## 2026-09-02 05:33:05.659Z window.error
+- message: Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+- source: http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185396
+- line: 956
+- col: 72
+- stack: 
+    TypeError: Cannot read properties of undefined (reading 'map')
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185396:956:72)
+        at renderWithHooks (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:11596:26)
+        at updateFunctionComponent (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:14630:28)
+        at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:15972:22)
+        at HTMLUnknownElement.callCallback2 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3680:22)
+        at Object.invokeGuardedCallbackDev (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3705:24)
+        at invokeGuardedCallback (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3739:39)
+        at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19818:15)
+        at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19251:20)
+        at workLoopSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19190:13)
+
+## 2026-09-02 05:33:05.659Z console.error
+- text: 
+    The above error occurred in the <CategoryPage> component:
+    
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185396:230:7)
+        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
+        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
+        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
+        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
+        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
+        at App
+    
+    Consider adding an error boundary to your tree to customize error handling behavior.
+    Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+
+## 2026-09-02 05:33:05.660Z window.error
+- message: Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+- source: http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef
+- line: 19466
+- col: 13
+- stack: 
+    TypeError: Cannot read properties of undefined (reading 'map')
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185396:956:72)
+        at renderWithHooks (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:11596:26)
+        at updateFunctionComponent (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:14630:28)
+        at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:15972:22)
+        at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19806:22)
+        at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19251:20)
+        at workLoopSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19190:13)
+        at renderRootSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19169:15)
+        at recoverFromConcurrentError (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18786:28)
+        at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18734:30)
+
+## 2026-09-02 05:33:06.648Z root.empty
+- url: http://localhost:3000/jobs/railway/rrb-ntpc
+
+## 2026-09-02 05:33:08.810Z load
+- url: http://localhost:3000/jobs/railway/rrb-ntpc
+
+## 2026-09-02 05:33:08.872Z window.error
+- message: Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+- source: http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405
+- line: 956
+- col: 72
+- stack: 
+    TypeError: Cannot read properties of undefined (reading 'map')
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405:956:72)
+        at renderWithHooks (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:11596:26)
+        at updateFunctionComponent (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:14630:28)
+        at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:15972:22)
+        at HTMLUnknownElement.callCallback2 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3680:22)
+        at Object.invokeGuardedCallbackDev (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3705:24)
+        at invokeGuardedCallback (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3739:39)
+        at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19818:15)
+        at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19251:20)
+        at workLoopSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19190:13)
+
+## 2026-09-02 05:33:08.874Z window.error
+- message: Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+- source: http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405
+- line: 956
+- col: 72
+- stack: 
+    TypeError: Cannot read properties of undefined (reading 'map')
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405:956:72)
+        at renderWithHooks (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:11596:26)
+        at updateFunctionComponent (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:14630:28)
+        at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:15972:22)
+        at HTMLUnknownElement.callCallback2 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3680:22)
+        at Object.invokeGuardedCallbackDev (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3705:24)
+        at invokeGuardedCallback (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3739:39)
+        at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19818:15)
+        at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19251:20)
+        at workLoopSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19190:13)
+
+## 2026-09-02 05:33:08.875Z console.error
+- text: 
+    The above error occurred in the <CategoryPage> component:
+    
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405:230:7)
+        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
+        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
+        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
+        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
+        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
+        at App
+    
+    Consider adding an error boundary to your tree to customize error handling behavior.
+    Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+
+## 2026-09-02 05:33:08.875Z window.error
+- message: Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+- source: http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef
+- line: 19466
+- col: 13
+- stack: 
+    TypeError: Cannot read properties of undefined (reading 'map')
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405:956:72)
+        at renderWithHooks (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:11596:26)
+        at updateFunctionComponent (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:14630:28)
+        at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:15972:22)
+        at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19806:22)
+        at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19251:20)
+        at workLoopSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19190:13)
+        at renderRootSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19169:15)
+        at recoverFromConcurrentError (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18786:28)
+        at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18734:30)
+
+## 2026-09-02 05:33:09.177Z root.empty
+- url: http://localhost:3000/jobs/railway/rrb-ntpc
+
+## 2026-09-02 05:33:11.325Z load
+- url: http://localhost:3000/jobs/railway/
+
+## 2026-09-02 05:33:11.354Z navigate
+- url: http://localhost:3000/jobs/railway/
+- via: replaceState
+
+## 2026-09-02 05:33:11.362Z window.error
+- message: Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+- source: http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405
+- line: 956
+- col: 72
+- stack: 
+    TypeError: Cannot read properties of undefined (reading 'map')
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405:956:72)
+        at renderWithHooks (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:11596:26)
+        at updateFunctionComponent (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:14630:28)
+        at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:15972:22)
+        at HTMLUnknownElement.callCallback2 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3680:22)
+        at Object.invokeGuardedCallbackDev (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3705:24)
+        at invokeGuardedCallback (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3739:39)
+        at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19818:15)
+        at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19251:20)
+        at workLoopSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19190:13)
+
+## 2026-09-02 05:33:11.363Z window.error
+- message: Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+- source: http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405
+- line: 956
+- col: 72
+- stack: 
+    TypeError: Cannot read properties of undefined (reading 'map')
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405:956:72)
+        at renderWithHooks (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:11596:26)
+        at updateFunctionComponent (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:14630:28)
+        at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:15972:22)
+        at HTMLUnknownElement.callCallback2 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3680:22)
+        at Object.invokeGuardedCallbackDev (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3705:24)
+        at invokeGuardedCallback (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3739:39)
+        at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19818:15)
+        at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19251:20)
+        at workLoopSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19190:13)
+
+## 2026-09-02 05:33:11.363Z console.error
+- text: 
+    The above error occurred in the <CategoryPage> component:
+    
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405:230:7)
+        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
+        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
+        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
+        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
+        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
+        at App
+    
+    Consider adding an error boundary to your tree to customize error handling behavior.
+    Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+
+## 2026-09-02 05:33:11.363Z window.error
+- message: Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+- source: http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef
+- line: 19466
+- col: 13
+- stack: 
+    TypeError: Cannot read properties of undefined (reading 'map')
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405:956:72)
+        at renderWithHooks (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:11596:26)
+        at updateFunctionComponent (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:14630:28)
+        at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:15972:22)
+        at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19806:22)
+        at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19251:20)
+        at workLoopSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19190:13)
+        at renderRootSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19169:15)
+        at recoverFromConcurrentError (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18786:28)
+        at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18734:30)
+
+## 2026-09-02 05:33:11.664Z root.empty
+- url: http://localhost:3000/jobs/railway/
+
+## 2026-09-02 05:33:16.763Z load
+- url: http://localhost:3000/jobs/railway
+
+## 2026-09-02 05:33:16.780Z navigate
+- url: http://localhost:3000/jobs/railway
+- via: replaceState
+
+## 2026-09-02 05:33:16.792Z window.error
+- message: Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+- source: http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405
+- line: 956
+- col: 72
+- stack: 
+    TypeError: Cannot read properties of undefined (reading 'map')
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405:956:72)
+        at renderWithHooks (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:11596:26)
+        at updateFunctionComponent (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:14630:28)
+        at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:15972:22)
+        at HTMLUnknownElement.callCallback2 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3680:22)
+        at Object.invokeGuardedCallbackDev (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3705:24)
+        at invokeGuardedCallback (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3739:39)
+        at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19818:15)
+        at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19251:20)
+        at workLoopSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19190:13)
+
+## 2026-09-02 05:33:16.793Z window.error
+- message: Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+- source: http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405
+- line: 956
+- col: 72
+- stack: 
+    TypeError: Cannot read properties of undefined (reading 'map')
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405:956:72)
+        at renderWithHooks (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:11596:26)
+        at updateFunctionComponent (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:14630:28)
+        at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:15972:22)
+        at HTMLUnknownElement.callCallback2 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3680:22)
+        at Object.invokeGuardedCallbackDev (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3705:24)
+        at invokeGuardedCallback (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3739:39)
+        at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19818:15)
+        at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19251:20)
+        at workLoopSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19190:13)
+
+## 2026-09-02 05:33:16.793Z console.error
+- text: 
+    The above error occurred in the <CategoryPage> component:
+    
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405:230:7)
+        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
+        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
+        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
+        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
+        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
+        at App
+    
+    Consider adding an error boundary to your tree to customize error handling behavior.
+    Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+
+## 2026-09-02 05:33:16.793Z window.error
+- message: Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+- source: http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef
+- line: 19466
+- col: 13
+- stack: 
+    TypeError: Cannot read properties of undefined (reading 'map')
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405:956:72)
+        at renderWithHooks (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:11596:26)
+        at updateFunctionComponent (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:14630:28)
+        at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:15972:22)
+        at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19806:22)
+        at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19251:20)
+        at workLoopSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19190:13)
+        at renderRootSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19169:15)
+        at recoverFromConcurrentError (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18786:28)
+        at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18734:30)
+
+## 2026-09-02 05:33:17.095Z root.empty
+- url: http://localhost:3000/jobs/railway
+
+## 2026-09-02 05:33:20.867Z load
+- url: http://localhost:3000/
+
+## 2026-09-02 05:33:20.907Z navigate
+- url: http://localhost:3000/
+- via: replaceState
+
+## 2026-09-02 05:33:22.394Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
+
+## 2026-09-02 05:33:22.395Z navigate
+- url: http://localhost:3000/jobs/railway
+- via: pushState
+
+## 2026-09-02 05:33:22.416Z window.error
+- message: Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+- source: http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405
+- line: 956
+- col: 72
+- stack: 
+    TypeError: Cannot read properties of undefined (reading 'map')
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405:956:72)
+        at renderWithHooks (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:11596:26)
+        at updateFunctionComponent (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:14630:28)
+        at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:15972:22)
+        at HTMLUnknownElement.callCallback2 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3680:22)
+        at Object.invokeGuardedCallbackDev (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3705:24)
+        at invokeGuardedCallback (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3739:39)
+        at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19818:15)
+        at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19251:20)
+        at workLoopSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19190:13)
+
+## 2026-09-02 05:33:22.418Z window.error
+- message: Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+- source: http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405
+- line: 956
+- col: 72
+- stack: 
+    TypeError: Cannot read properties of undefined (reading 'map')
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405:956:72)
+        at renderWithHooks (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:11596:26)
+        at updateFunctionComponent (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:14630:28)
+        at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:15972:22)
+        at HTMLUnknownElement.callCallback2 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3680:22)
+        at Object.invokeGuardedCallbackDev (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3705:24)
+        at invokeGuardedCallback (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3739:39)
+        at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19818:15)
+        at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19251:20)
+        at workLoopSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19190:13)
+
+## 2026-09-02 05:33:22.418Z console.error
+- text: 
+    The above error occurred in the <CategoryPage> component:
+    
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405:230:7)
+        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
+        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
+        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
+        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
+        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
+        at App
+    
+    Consider adding an error boundary to your tree to customize error handling behavior.
+    Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+
+## 2026-09-02 05:33:22.418Z window.error
+- message: Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+- source: http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef
+- line: 19466
+- col: 13
+- stack: 
+    TypeError: Cannot read properties of undefined (reading 'map')
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405:956:72)
+        at renderWithHooks (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:11596:26)
+        at updateFunctionComponent (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:14630:28)
+        at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:15972:22)
+        at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19806:22)
+        at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19251:20)
+        at workLoopSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19190:13)
+        at renderRootSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19169:15)
+        at recoverFromConcurrentError (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18786:28)
+        at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18734:30)
+
+## 2026-09-02 05:33:22.720Z root.empty
+- url: http://localhost:3000/jobs/railway
+
+## 2026-09-02 05:33:24.120Z load
+- url: http://localhost:3000/jobs/railway
+
+## 2026-09-02 05:33:24.154Z window.error
+- message: Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+- source: http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405
+- line: 956
+- col: 72
+- stack: 
+    TypeError: Cannot read properties of undefined (reading 'map')
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405:956:72)
+        at renderWithHooks (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:11596:26)
+        at updateFunctionComponent (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:14630:28)
+        at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:15972:22)
+        at HTMLUnknownElement.callCallback2 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3680:22)
+        at Object.invokeGuardedCallbackDev (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3705:24)
+        at invokeGuardedCallback (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3739:39)
+        at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19818:15)
+        at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19251:20)
+        at workLoopSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19190:13)
+
+## 2026-09-02 05:33:24.155Z window.error
+- message: Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+- source: http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405
+- line: 956
+- col: 72
+- stack: 
+    TypeError: Cannot read properties of undefined (reading 'map')
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405:956:72)
+        at renderWithHooks (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:11596:26)
+        at updateFunctionComponent (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:14630:28)
+        at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:15972:22)
+        at HTMLUnknownElement.callCallback2 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3680:22)
+        at Object.invokeGuardedCallbackDev (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3705:24)
+        at invokeGuardedCallback (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3739:39)
+        at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19818:15)
+        at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19251:20)
+        at workLoopSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19190:13)
+
+## 2026-09-02 05:33:24.155Z console.error
+- text: 
+    The above error occurred in the <CategoryPage> component:
+    
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405:230:7)
+        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
+        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
+        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
+        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
+        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
+        at App
+    
+    Consider adding an error boundary to your tree to customize error handling behavior.
+    Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+
+## 2026-09-02 05:33:24.155Z window.error
+- message: Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+- source: http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef
+- line: 19466
+- col: 13
+- stack: 
+    TypeError: Cannot read properties of undefined (reading 'map')
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405:956:72)
+        at renderWithHooks (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:11596:26)
+        at updateFunctionComponent (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:14630:28)
+        at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:15972:22)
+        at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19806:22)
+        at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19251:20)
+        at workLoopSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19190:13)
+        at renderRootSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19169:15)
+        at recoverFromConcurrentError (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18786:28)
+        at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18734:30)
+
+## 2026-09-02 05:33:24.457Z root.empty
+- url: http://localhost:3000/jobs/railway
+
+## 2026-09-02 05:33:25.443Z load
+- url: http://localhost:3000/jobs/railway
+
+## 2026-09-02 05:33:25.473Z window.error
+- message: Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+- source: http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405
+- line: 956
+- col: 72
+- stack: 
+    TypeError: Cannot read properties of undefined (reading 'map')
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405:956:72)
+        at renderWithHooks (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:11596:26)
+        at updateFunctionComponent (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:14630:28)
+        at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:15972:22)
+        at HTMLUnknownElement.callCallback2 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3680:22)
+        at Object.invokeGuardedCallbackDev (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3705:24)
+        at invokeGuardedCallback (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3739:39)
+        at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19818:15)
+        at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19251:20)
+        at workLoopSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19190:13)
+
+## 2026-09-02 05:33:25.474Z window.error
+- message: Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+- source: http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405
+- line: 956
+- col: 72
+- stack: 
+    TypeError: Cannot read properties of undefined (reading 'map')
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405:956:72)
+        at renderWithHooks (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:11596:26)
+        at updateFunctionComponent (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:14630:28)
+        at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:15972:22)
+        at HTMLUnknownElement.callCallback2 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3680:22)
+        at Object.invokeGuardedCallbackDev (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3705:24)
+        at invokeGuardedCallback (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3739:39)
+        at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19818:15)
+        at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19251:20)
+        at workLoopSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19190:13)
+
+## 2026-09-02 05:33:25.474Z console.error
+- text: 
+    The above error occurred in the <CategoryPage> component:
+    
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405:230:7)
+        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
+        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
+        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
+        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
+        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
+        at App
+    
+    Consider adding an error boundary to your tree to customize error handling behavior.
+    Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+
+## 2026-09-02 05:33:25.474Z window.error
+- message: Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+- source: http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef
+- line: 19466
+- col: 13
+- stack: 
+    TypeError: Cannot read properties of undefined (reading 'map')
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327185405:956:72)
+        at renderWithHooks (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:11596:26)
+        at updateFunctionComponent (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:14630:28)
+        at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:15972:22)
+        at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19806:22)
+        at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19251:20)
+        at workLoopSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19190:13)
+        at renderRootSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19169:15)
+        at recoverFromConcurrentError (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18786:28)
+        at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18734:30)
+
+## 2026-09-02 05:33:25.775Z root.empty
+- url: http://localhost:3000/jobs/railway
+
+## 2026-09-02 05:33:28.987Z load
+- url: http://localhost:3000/
+
+## 2026-09-02 05:33:29.027Z navigate
+- url: http://localhost:3000/
+- via: replaceState
+
+## 2026-09-02 05:33:30.276Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"UPSC"}
+
+## 2026-09-02 05:33:30.278Z navigate
+- url: http://localhost:3000/jobs/upsc
+- via: pushState
+
+## 2026-09-02 05:33:31.361Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
+
+## 2026-09-02 05:33:31.362Z navigate
+- url: http://localhost:3000/jobs/railway
+- via: pushState
+
+## 2026-09-02 05:33:34.106Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police"}
+
+## 2026-09-02 05:33:34.107Z navigate
+- url: http://localhost:3000/jobs/police
+- via: pushState
+
+## 2026-09-02 05:33:34.863Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
+
+## 2026-09-02 05:33:34.864Z navigate
+- url: http://localhost:3000/jobs/railway
+- via: pushState
+
+## 2026-09-02 05:33:35.613Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Home"}
+
+## 2026-09-02 05:33:35.614Z navigate
+- url: http://localhost:3000/
+- via: pushState
+
+## 2026-09-02 05:33:36.414Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
+
+## 2026-09-02 05:33:36.415Z navigate
+- url: http://localhost:3000/jobs/railway
+- via: pushState
+
+## 2026-09-02 05:33:38.441Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Commercial Cum Ticket Clerk"}
+
+## 2026-09-02 05:33:38.442Z navigate
+- url: http://localhost:3000/jobs/railway/commercial-cum-ticket-clerk
+- via: pushState
+
+## 2026-09-02 05:33:40.346Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Accounts Clerk Cum Typist"}
+
+## 2026-09-02 05:33:40.348Z navigate
+- url: http://localhost:3000/jobs/railway/accounts-clerk-cum-typist
+- via: pushState
+
+## 2026-09-02 05:33:46.579Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police"}
+
+## 2026-09-02 05:33:46.580Z navigate
+- url: http://localhost:3000/jobs/police
+- via: pushState
+
+## 2026-09-02 05:33:50.337Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
+
+## 2026-09-02 05:33:50.338Z navigate
+- url: http://localhost:3000/jobs/railway
+- via: pushState
+
+## 2026-09-02 05:34:10.443Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Commercial Cum Ticket Clerk"}
+
+## 2026-09-02 05:34:10.445Z navigate
+- url: http://localhost:3000/jobs/railway/commercial-cum-ticket-clerk
+- via: pushState
+
+## 2026-09-02 05:34:35.731Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Station Master"}
+
+## 2026-09-02 05:34:35.733Z navigate
+- url: http://localhost:3000/jobs/railway/station-master
+- via: pushState
+
+## 2026-09-02 05:39:03.665Z window.error
+- message: Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+- source: http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327543511
+- line: 956
+- col: 72
+- stack: 
+    TypeError: Cannot read properties of undefined (reading 'map')
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327543511:956:72)
+        at renderWithHooks (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:11596:26)
+        at updateFunctionComponent (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:14630:28)
+        at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:15972:22)
+        at HTMLUnknownElement.callCallback2 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3680:22)
+        at Object.invokeGuardedCallbackDev (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3705:24)
+        at invokeGuardedCallback (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3739:39)
+        at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19818:15)
+        at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19251:20)
+        at workLoopSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19190:13)
+
+## 2026-09-02 05:39:03.667Z window.error
+- message: Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+- source: http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327543511
+- line: 956
+- col: 72
+- stack: 
+    TypeError: Cannot read properties of undefined (reading 'map')
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327543511:956:72)
+        at renderWithHooks (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:11596:26)
+        at updateFunctionComponent (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:14630:28)
+        at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:15972:22)
+        at HTMLUnknownElement.callCallback2 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3680:22)
+        at Object.invokeGuardedCallbackDev (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3705:24)
+        at invokeGuardedCallback (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:3739:39)
+        at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19818:15)
+        at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19251:20)
+        at workLoopSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19190:13)
+
+## 2026-09-02 05:39:03.668Z console.error
+- text: 
+    The above error occurred in the <CategoryPage> component:
+    
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327543511:230:7)
+        at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:6647:26)
+        at Routes (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7572:3)
+        at Router (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:7511:13)
+        at BrowserRouter (http://localhost:3000/node_modules/.vite/deps/react-router-dom.js?v=c22824ef:10816:3)
+        at SidebarProvider (http://localhost:3000/src/components/SidebarProvider.jsx:6:35)
+        at App
+    
+    Consider adding an error boundary to your tree to customize error handling behavior.
+    Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+
+## 2026-09-02 05:39:03.668Z window.error
+- message: Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+- source: http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef
+- line: 19466
+- col: 13
+- stack: 
+    TypeError: Cannot read properties of undefined (reading 'map')
+        at CategoryPage (http://localhost:3000/src/pages/CategoryPage.jsx?t=1788327543511:956:72)
+        at renderWithHooks (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:11596:26)
+        at updateFunctionComponent (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:14630:28)
+        at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:15972:22)
+        at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19806:22)
+        at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19251:20)
+        at workLoopSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19190:13)
+        at renderRootSync (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:19169:15)
+        at recoverFromConcurrentError (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18786:28)
+        at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18734:30)
+
+## 2026-09-02 05:39:04.650Z root.empty
+- url: http://localhost:3000/jobs/railway/station-master
+
+## 2026-09-02 06:25:05.988Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police"}
+
+## 2026-09-02 06:25:05.989Z navigate
+- url: http://localhost:3000/jobs/police
+- via: pushState
+
+## 2026-09-02 06:25:07.220Z load
+- url: http://localhost:3000/jobs/police
+
+## 2026-09-02 06:43:24.743Z load
+- url: http://localhost:3000/admin
+
+## 2026-09-02 06:43:24.782Z navigate
+- url: http://localhost:3000/admin
+- via: replaceState
+
+## 2026-09-02 06:43:24.783Z console.warn
+- text: No routes matched location "/admin" 
+
+## 2026-09-02 06:43:27.501Z load
+- url: http://localhost:3000/admin
+
+## 2026-09-02 06:43:27.522Z console.warn
+- text: No routes matched location "/admin" 
+
+## 2026-09-02 06:43:33.022Z load
+- url: http://localhost:3000/
+
+## 2026-09-02 06:43:33.041Z navigate
+- url: http://localhost:3000/
+- via: replaceState
+
+## 2026-09-02 06:44:43.110Z load
+- url: http://localhost:3000/
+
+## 2026-09-02 06:44:43.123Z load
+- url: http://localhost:3000/jobs/police
+
+## 2026-09-02 06:44:43.176Z network.error
+- method: GET
+- url: http://localhost:4000/api/categories
+- message: Failed to fetch
+- durationMs: 10
+
+## 2026-09-02 06:44:43.177Z console.error
+- text: 
+    TypeError: Failed to fetch
+        at window.fetch (http://localhost:3000/@id/virtual:session-journal-client:328:28)
+        at window.fetch (http://localhost:3000/:496:23)
+        at fetchJson (http://localhost:3000/src/data/api.js?t=1788331288339:4:26)
+        at fetchCategories (http://localhost:3000/src/data/api.js?t=1788331288339:18:25)
+        at http://localhost:3000/src/components/TopHeader.jsx?t=1788331288345:57:5
+        at commitHookEffectListMount (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:16963:34)
+        at commitPassiveMountOnFiber (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18206:19)
+        at commitPassiveMountEffects_complete (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18179:17)
+        at commitPassiveMountEffects_begin (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18169:15)
+        at commitPassiveMountEffects (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18159:11)
+
+## 2026-09-02 06:44:43.177Z network.error
+- method: GET
+- url: http://localhost:4000/api/categories
+- message: Failed to fetch
+- durationMs: 10
+
+## 2026-09-02 06:44:43.177Z console.error
+- text: 
+    TypeError: Failed to fetch
+        at window.fetch (http://localhost:3000/@id/virtual:session-journal-client:328:28)
+        at window.fetch (http://localhost:3000/:496:23)
+        at fetchJson (http://localhost:3000/src/data/api.js?t=1788331288339:4:26)
+        at fetchCategories (http://localhost:3000/src/data/api.js?t=1788331288339:18:25)
+        at http://localhost:3000/src/components/CategoryNav.jsx?t=1788331288348:29:5
+        at commitHookEffectListMount (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:16963:34)
+        at commitPassiveMountOnFiber (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18206:19)
+        at commitPassiveMountEffects_complete (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18179:17)
+        at commitPassiveMountEffects_begin (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18169:15)
+        at commitPassiveMountEffects (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18159:11)
+
+## 2026-09-02 06:44:43.179Z network.error
+- method: GET
+- url: http://localhost:4000/api/categories
+- message: Failed to fetch
+- durationMs: 12
+
+## 2026-09-02 06:44:43.179Z console.error
+- text: 
+    TypeError: Failed to fetch
+        at window.fetch (http://localhost:3000/@id/virtual:session-journal-client:328:28)
+        at window.fetch (http://localhost:3000/:496:23)
+        at fetchJson (http://localhost:3000/src/data/api.js?t=1788331288339:4:26)
+        at fetchCategories (http://localhost:3000/src/data/api.js?t=1788331288339:18:25)
+        at http://localhost:3000/src/components/SiteFooter.jsx?t=1788331288342:10:5
+        at commitHookEffectListMount (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:16963:34)
+        at commitPassiveMountOnFiber (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18206:19)
+        at commitPassiveMountEffects_complete (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18179:17)
+        at commitPassiveMountEffects_begin (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18169:15)
+        at commitPassiveMountEffects (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18159:11)
+
+## 2026-09-02 06:44:43.236Z network.error
+- method: GET
+- url: http://localhost:4000/api/categories
+- message: Failed to fetch
+- durationMs: 8
+
+## 2026-09-02 06:44:43.236Z console.error
+- text: 
+    TypeError: Failed to fetch
+        at window.fetch (http://localhost:3000/@id/virtual:session-journal-client:328:28)
+        at window.fetch (http://localhost:3000/jobs/police:496:23)
+        at fetchJson (http://localhost:3000/src/data/api.js?t=1788331288339:4:26)
+        at fetchCategories (http://localhost:3000/src/data/api.js?t=1788331288339:18:25)
+        at http://localhost:3000/src/components/TopHeader.jsx?t=1788331288345:57:5
+        at commitHookEffectListMount (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:16963:34)
+        at commitPassiveMountOnFiber (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18206:19)
+        at commitPassiveMountEffects_complete (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18179:17)
+        at commitPassiveMountEffects_begin (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18169:15)
+        at commitPassiveMountEffects (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18159:11)
+
+## 2026-09-02 06:44:43.236Z network.error
+- method: GET
+- url: http://localhost:4000/api/categories
+- message: Failed to fetch
+- durationMs: 8
+
+## 2026-09-02 06:44:43.236Z console.error
+- text: 
+    TypeError: Failed to fetch
+        at window.fetch (http://localhost:3000/@id/virtual:session-journal-client:328:28)
+        at window.fetch (http://localhost:3000/jobs/police:496:23)
+        at fetchJson (http://localhost:3000/src/data/api.js?t=1788331288339:4:26)
+        at fetchCategories (http://localhost:3000/src/data/api.js?t=1788331288339:18:25)
+        at http://localhost:3000/src/components/CategoryNav.jsx?t=1788331288348:29:5
+        at commitHookEffectListMount (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:16963:34)
+        at commitPassiveMountOnFiber (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18206:19)
+        at commitPassiveMountEffects_complete (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18179:17)
+        at commitPassiveMountEffects_begin (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18169:15)
+        at commitPassiveMountEffects (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18159:11)
+
+## 2026-09-02 06:44:43.236Z network.error
+- method: GET
+- url: http://localhost:4000/api/categories
+- message: Failed to fetch
+- durationMs: 8
+
+## 2026-09-02 06:44:43.236Z console.error
+- text: 
+    TypeError: Failed to fetch
+        at window.fetch (http://localhost:3000/@id/virtual:session-journal-client:328:28)
+        at window.fetch (http://localhost:3000/jobs/police:496:23)
+        at fetchJson (http://localhost:3000/src/data/api.js?t=1788331288339:4:26)
+        at fetchCategories (http://localhost:3000/src/data/api.js?t=1788331288339:18:25)
+        at http://localhost:3000/src/components/SiteFooter.jsx?t=1788331288342:10:5
+        at commitHookEffectListMount (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:16963:34)
+        at commitPassiveMountOnFiber (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18206:19)
+        at commitPassiveMountEffects_complete (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18179:17)
+        at commitPassiveMountEffects_begin (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18169:15)
+        at commitPassiveMountEffects (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=c22824ef:18159:11)
+
+## 2026-09-02 06:51:28.691Z load
+- url: http://localhost:3000/admin
+
+## 2026-09-02 06:51:28.730Z navigate
+- url: http://localhost:3000/admin
+- via: replaceState
+
+## 2026-09-02 06:51:28.731Z console.warn
+- text: No routes matched location "/admin" 
+
+## 2026-09-02 06:51:42.897Z load
+- url: http://localhost:3000/
+
+## 2026-09-02 06:56:24.876Z load
+- url: http://localhost:3000/admin/login
+
+## 2026-09-02 06:56:24.910Z navigate
+- url: http://localhost:3000/admin/login
+- via: replaceState
+
+## 2026-09-02 06:56:24.911Z console.warn
+- text: No routes matched location "/admin/login" 
+
+## 2026-12-14 11:03:13.192Z load
+- url: http://localhost:3000/
+
+## 2026-12-14 11:03:13.287Z navigate
+- url: http://localhost:3000/
+- via: replaceState
+
+## 2026-12-14 11:03:13.332Z network.error
+- method: GET
+- url: http://localhost:4000/api/categories
+- message: Failed to fetch
+- durationMs: 20
+
+## 2026-12-14 11:03:13.332Z console.error
+- text: 
+    TypeError: Failed to fetch
+        at window.fetch (http://localhost:3000/@id/virtual:session-journal-client:328:28)
+        at window.fetch (http://localhost:3000/:496:23)
+        at fetchJson (http://localhost:3000/src/data/api.js:4:26)
+        at fetchCategories (http://localhost:3000/src/data/api.js:18:25)
+        at http://localhost:3000/src/components/TopHeader.jsx:57:5
+        at commitHookEffectListMount (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:16963:34)
+        at commitPassiveMountOnFiber (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18206:19)
+        at commitPassiveMountEffects_complete (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18179:17)
+        at commitPassiveMountEffects_begin (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18169:15)
+        at commitPassiveMountEffects (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18159:11)
+
+## 2026-12-14 11:03:13.332Z network.error
+- method: GET
+- url: http://localhost:4000/api/categories
+- message: Failed to fetch
+- durationMs: 21
+
+## 2026-12-14 11:03:13.332Z console.error
+- text: 
+    TypeError: Failed to fetch
+        at window.fetch (http://localhost:3000/@id/virtual:session-journal-client:328:28)
+        at window.fetch (http://localhost:3000/:496:23)
+        at fetchJson (http://localhost:3000/src/data/api.js:4:26)
+        at fetchCategories (http://localhost:3000/src/data/api.js:18:25)
+        at http://localhost:3000/src/components/CategoryNav.jsx:29:5
+        at commitHookEffectListMount (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:16963:34)
+        at commitPassiveMountOnFiber (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18206:19)
+        at commitPassiveMountEffects_complete (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18179:17)
+        at commitPassiveMountEffects_begin (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18169:15)
+        at commitPassiveMountEffects (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18159:11)
+
+## 2026-12-14 11:03:13.332Z network.error
+- method: GET
+- url: http://localhost:4000/api/categories
+- message: Failed to fetch
+- durationMs: 21
+
+## 2026-12-14 11:03:13.332Z console.error
+- text: 
+    TypeError: Failed to fetch
+        at window.fetch (http://localhost:3000/@id/virtual:session-journal-client:328:28)
+        at window.fetch (http://localhost:3000/:496:23)
+        at fetchJson (http://localhost:3000/src/data/api.js:4:26)
+        at fetchCategories (http://localhost:3000/src/data/api.js:18:25)
+        at http://localhost:3000/src/components/SiteFooter.jsx:10:5
+        at commitHookEffectListMount (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:16963:34)
+        at commitPassiveMountOnFiber (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18206:19)
+        at commitPassiveMountEffects_complete (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18179:17)
+        at commitPassiveMountEffects_begin (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18169:15)
+        at commitPassiveMountEffects (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18159:11)
+
+## 2026-12-14 11:03:15.092Z click
+- element: {"tag":"button","role":null,"ariaLabel":"Open website menu","name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Menu"}
+
+## 2026-12-14 11:03:15.820Z click
+- element: {"tag":"button","role":null,"ariaLabel":"Open website menu","name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Menu"}
+
+## 2026-12-14 11:03:16.171Z click
+- element: {"tag":"button","role":null,"ariaLabel":"Open website menu","name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Menu"}
+
+## 2026-12-14 11:03:19.381Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Home"}
+
+## 2026-12-14 11:03:19.383Z navigate
+- url: http://localhost:3000/
+- via: replaceState
+
+## 2026-12-14 11:03:20.792Z click
+- element: {"tag":"span","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
+
+## 2026-12-14 11:03:23.859Z click
+- element: {"tag":"span","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
+
+## 2026-12-14 11:03:24.378Z click
+- element: {"tag":"span","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
+
+## 2026-12-14 11:03:30.042Z click
+- element: {"tag":"span","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"SSC"}
+
+## 2026-12-14 11:03:34.247Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Home"}
+
+## 2026-12-14 11:03:34.247Z navigate
+- url: http://localhost:3000/
+- via: replaceState
+
+## 2026-12-14 11:03:35.124Z click
+- element: {"tag":"span","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
+
+## 2026-12-14 11:03:36.137Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Start with Police jobs "}
+
+## 2026-12-14 11:03:36.138Z navigate
+- url: http://localhost:3000/jobs/police
+- via: pushState
+
+## 2026-12-14 11:03:36.167Z network.error
+- method: GET
+- url: http://localhost:4000/api/categories
+- message: Failed to fetch
+- durationMs: 18
+
+## 2026-12-14 11:03:36.167Z console.error
+- text: 
+    TypeError: Failed to fetch
+        at window.fetch (http://localhost:3000/@id/virtual:session-journal-client:328:28)
+        at window.fetch (http://localhost:3000/:496:23)
+        at fetchJson (http://localhost:3000/src/data/api.js:4:26)
+        at fetchCategories (http://localhost:3000/src/data/api.js:18:25)
+        at http://localhost:3000/src/components/TopHeader.jsx:57:5
+        at commitHookEffectListMount (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:16963:34)
+        at commitPassiveMountOnFiber (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18206:19)
+        at commitPassiveMountEffects_complete (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18179:17)
+        at commitPassiveMountEffects_begin (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18169:15)
+        at commitPassiveMountEffects (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18159:11)
+
+## 2026-12-14 11:03:36.168Z network.error
+- method: GET
+- url: http://localhost:4000/api/categories
+- message: Failed to fetch
+- durationMs: 19
+
+## 2026-12-14 11:03:36.168Z console.error
+- text: 
+    TypeError: Failed to fetch
+        at window.fetch (http://localhost:3000/@id/virtual:session-journal-client:328:28)
+        at window.fetch (http://localhost:3000/:496:23)
+        at fetchJson (http://localhost:3000/src/data/api.js:4:26)
+        at fetchCategories (http://localhost:3000/src/data/api.js:18:25)
+        at http://localhost:3000/src/components/CategoryNav.jsx:29:5
+        at commitHookEffectListMount (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:16963:34)
+        at commitPassiveMountOnFiber (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18206:19)
+        at commitPassiveMountEffects_complete (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18179:17)
+        at commitPassiveMountEffects_begin (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18169:15)
+        at commitPassiveMountEffects (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18159:11)
+
+## 2026-12-14 11:03:36.168Z network.error
+- method: GET
+- url: http://localhost:4000/api/categories
+- message: Failed to fetch
+- durationMs: 19
+
+## 2026-12-14 11:03:36.168Z console.error
+- text: 
+    TypeError: Failed to fetch
+        at window.fetch (http://localhost:3000/@id/virtual:session-journal-client:328:28)
+        at window.fetch (http://localhost:3000/:496:23)
+        at fetchJson (http://localhost:3000/src/data/api.js:4:26)
+        at fetchCategories (http://localhost:3000/src/data/api.js:18:25)
+        at http://localhost:3000/src/components/SiteFooter.jsx:10:5
+        at commitHookEffectListMount (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:16963:34)
+        at commitPassiveMountOnFiber (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18206:19)
+        at commitPassiveMountEffects_complete (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18179:17)
+        at commitPassiveMountEffects_begin (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18169:15)
+        at commitPassiveMountEffects (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18159:11)
+
+## 2026-12-14 11:03:44.326Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Constable (Driver)"}
+
+## 2026-12-14 11:03:44.327Z navigate
+- url: http://localhost:3000/jobs/police/constable-driver
+- via: pushState
+
+## 2026-12-14 11:03:44.836Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police Constable"}
+
+## 2026-12-14 11:03:44.837Z navigate
+- url: http://localhost:3000/jobs/police/police-constable
+- via: pushState
+
+## 2026-12-14 11:03:46.464Z click
+- element: {"tag":"ul","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"RailwayPoliceUPSCSSCBankingDefenceTeachingPostalPSUDRDOISROJudiciaryState GovernmentTechnical JobsMedical JobsClerk JobsOther Government Jobs"}
+
+## 2026-12-14 11:03:50.664Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Assistant Superintendent of Police (ASP)"}
+
+## 2026-12-14 11:03:50.665Z navigate
+- url: http://localhost:3000/jobs/police/assistant-superintendent-of-police-asp
+- via: pushState
+
+## 2026-12-14 11:03:51.744Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"SSB Constable"}
+
+## 2026-12-14 11:03:51.745Z navigate
+- url: http://localhost:3000/jobs/police/ssb-constable
+- via: pushState
+
+## 2026-12-14 11:03:52.944Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police Constable"}
+
+## 2026-12-14 11:03:52.945Z navigate
+- url: http://localhost:3000/jobs/police/police-constable
+- via: pushState
+
+## 2026-12-14 11:03:53.394Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police Head Constable"}
+
+## 2026-12-14 11:03:53.395Z navigate
+- url: http://localhost:3000/jobs/police/police-head-constable
+- via: pushState
+
+## 2026-12-14 11:03:57.001Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Constable (Driver)"}
+
+## 2026-12-14 11:03:57.002Z navigate
+- url: http://localhost:3000/jobs/police/constable-driver
+- via: pushState
+
+## 2026-12-14 11:03:59.094Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Head Constable (Ministerial)"}
+
+## 2026-12-14 11:03:59.095Z navigate
+- url: http://localhost:3000/jobs/police/head-constable-ministerial
+- via: pushState
+
+## 2026-12-14 11:03:59.889Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police Inspector"}
+
+## 2026-12-14 11:03:59.889Z navigate
+- url: http://localhost:3000/jobs/police/police-inspector
+- via: pushState
+
+## 2026-12-14 11:04:00.655Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police Sub-Inspector (SI)"}
+
+## 2026-12-14 11:04:00.655Z navigate
+- url: http://localhost:3000/jobs/police/police-sub-inspector-si
+- via: pushState
+
+## 2026-12-14 11:04:01.524Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Deputy Superintendent of Police (DSP)"}
+
+## 2026-12-14 11:04:01.525Z navigate
+- url: http://localhost:3000/jobs/police/deputy-superintendent-of-police-dsp
+- via: pushState
+
+## 2026-12-14 11:04:48.289Z click
+- element: {"tag":"span","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police"}
+
+## 2026-12-14 11:04:48.610Z click
+- element: {"tag":"span","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police"}
+
+## 2026-12-14 11:06:20.141Z load
+- url: http://localhost:3000/jobs/police/deputy-superintendent-of-police-dsp
+
+## 2026-12-14 11:06:20.215Z network.error
+- method: GET
+- url: http://localhost:4000/api/categories
+- message: Failed to fetch
+- durationMs: 31
+
+## 2026-12-14 11:06:20.216Z console.error
+- text: 
+    TypeError: Failed to fetch
+        at window.fetch (http://localhost:3000/@id/virtual:session-journal-client:328:28)
+        at window.fetch (http://localhost:3000/jobs/police/deputy-superintendent-of-police-dsp:496:23)
+        at fetchJson (http://localhost:3000/src/data/api.js:4:26)
+        at fetchCategories (http://localhost:3000/src/data/api.js:18:25)
+        at http://localhost:3000/src/components/TopHeader.jsx:57:5
+        at commitHookEffectListMount (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:16963:34)
+        at commitPassiveMountOnFiber (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18206:19)
+        at commitPassiveMountEffects_complete (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18179:17)
+        at commitPassiveMountEffects_begin (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18169:15)
+        at commitPassiveMountEffects (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18159:11)
+
+## 2026-12-14 11:06:20.216Z network.error
+- method: GET
+- url: http://localhost:4000/api/categories
+- message: Failed to fetch
+- durationMs: 32
+
+## 2026-12-14 11:06:20.216Z console.error
+- text: 
+    TypeError: Failed to fetch
+        at window.fetch (http://localhost:3000/@id/virtual:session-journal-client:328:28)
+        at window.fetch (http://localhost:3000/jobs/police/deputy-superintendent-of-police-dsp:496:23)
+        at fetchJson (http://localhost:3000/src/data/api.js:4:26)
+        at fetchCategories (http://localhost:3000/src/data/api.js:18:25)
+        at http://localhost:3000/src/components/CategoryNav.jsx:29:5
+        at commitHookEffectListMount (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:16963:34)
+        at commitPassiveMountOnFiber (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18206:19)
+        at commitPassiveMountEffects_complete (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18179:17)
+        at commitPassiveMountEffects_begin (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18169:15)
+        at commitPassiveMountEffects (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18159:11)
+
+## 2026-12-14 11:06:20.216Z network.error
+- method: GET
+- url: http://localhost:4000/api/categories
+- message: Failed to fetch
+- durationMs: 32
+
+## 2026-12-14 11:06:20.216Z console.error
+- text: 
+    TypeError: Failed to fetch
+        at window.fetch (http://localhost:3000/@id/virtual:session-journal-client:328:28)
+        at window.fetch (http://localhost:3000/jobs/police/deputy-superintendent-of-police-dsp:496:23)
+        at fetchJson (http://localhost:3000/src/data/api.js:4:26)
+        at fetchCategories (http://localhost:3000/src/data/api.js:18:25)
+        at http://localhost:3000/src/components/SiteFooter.jsx:10:5
+        at commitHookEffectListMount (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:16963:34)
+        at commitPassiveMountOnFiber (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18206:19)
+        at commitPassiveMountEffects_complete (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18179:17)
+        at commitPassiveMountEffects_begin (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18169:15)
+        at commitPassiveMountEffects (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18159:11)
+
+## 2026-12-14 11:06:20.937Z load
+- url: http://localhost:3000/jobs/police/deputy-superintendent-of-police-dsp
+
+## 2026-12-14 11:06:20.967Z network.error
+- method: GET
+- url: http://localhost:4000/api/categories
+- message: Failed to fetch
+- durationMs: 3
+
+## 2026-12-14 11:06:20.967Z console.error
+- text: 
+    TypeError: Failed to fetch
+        at window.fetch (http://localhost:3000/@id/virtual:session-journal-client:328:28)
+        at window.fetch (http://localhost:3000/jobs/police/deputy-superintendent-of-police-dsp:496:23)
+        at fetchJson (http://localhost:3000/src/data/api.js:4:26)
+        at fetchCategories (http://localhost:3000/src/data/api.js:18:25)
+        at http://localhost:3000/src/components/TopHeader.jsx:57:5
+        at commitHookEffectListMount (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:16963:34)
+        at commitPassiveMountOnFiber (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18206:19)
+        at commitPassiveMountEffects_complete (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18179:17)
+        at commitPassiveMountEffects_begin (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18169:15)
+        at commitPassiveMountEffects (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18159:11)
+
+## 2026-12-14 11:06:20.967Z network.error
+- method: GET
+- url: http://localhost:4000/api/categories
+- message: Failed to fetch
+- durationMs: 3
+
+## 2026-12-14 11:06:20.967Z console.error
+- text: 
+    TypeError: Failed to fetch
+        at window.fetch (http://localhost:3000/@id/virtual:session-journal-client:328:28)
+        at window.fetch (http://localhost:3000/jobs/police/deputy-superintendent-of-police-dsp:496:23)
+        at fetchJson (http://localhost:3000/src/data/api.js:4:26)
+        at fetchCategories (http://localhost:3000/src/data/api.js:18:25)
+        at http://localhost:3000/src/components/CategoryNav.jsx:29:5
+        at commitHookEffectListMount (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:16963:34)
+        at commitPassiveMountOnFiber (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18206:19)
+        at commitPassiveMountEffects_complete (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18179:17)
+        at commitPassiveMountEffects_begin (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18169:15)
+        at commitPassiveMountEffects (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18159:11)
+
+## 2026-12-14 11:06:20.970Z network.error
+- method: GET
+- url: http://localhost:4000/api/categories
+- message: Failed to fetch
+- durationMs: 5
+
+## 2026-12-14 11:06:20.970Z console.error
+- text: 
+    TypeError: Failed to fetch
+        at window.fetch (http://localhost:3000/@id/virtual:session-journal-client:328:28)
+        at window.fetch (http://localhost:3000/jobs/police/deputy-superintendent-of-police-dsp:496:23)
+        at fetchJson (http://localhost:3000/src/data/api.js:4:26)
+        at fetchCategories (http://localhost:3000/src/data/api.js:18:25)
+        at http://localhost:3000/src/components/SiteFooter.jsx:10:5
+        at commitHookEffectListMount (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:16963:34)
+        at commitPassiveMountOnFiber (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18206:19)
+        at commitPassiveMountEffects_complete (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18179:17)
+        at commitPassiveMountEffects_begin (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18169:15)
+        at commitPassiveMountEffects (http://localhost:3000/node_modules/.vite/deps/chunk-OGKD6Q5V.js?v=ade1480a:18159:11)
+
+## 2026-12-14 11:06:21.786Z click
+- element: {"tag":"span","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
 

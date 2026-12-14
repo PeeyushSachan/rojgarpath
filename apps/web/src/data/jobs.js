@@ -57,6 +57,75 @@ const policePopularPost = (title, track = 'State or central police recruitment t
         ],
     });
 
+const slugify = (s) =>
+    s
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/(^-|-$)/g, '');
+
+export { slugify };
+
+const makeLightweightPost = (title, group, summary = '') => ({
+    id: slugify(title),
+    slug: slugify(title),
+    title,
+    group,
+    summary,
+    searchText: `${title} ${group}`.toLowerCase(),
+    metadata: {
+        exam: title,
+        recruitmentAuthority: 'Railway Recruitment Board',
+        jobProfile: title,
+        careerGrowth: 'Railway career progression and official recruitment process.',
+        currentRecruitment: summary || 'Official recruitment cycle details are available after opening the post.',
+        source: 'https://indianrailways.gov.in',
+    },
+});
+
+const normalizeLightweightPost = (post, groupName = 'General') => {
+    const title = post?.title || post?.name || 'Untitled Post';
+    const slug = post?.slug || post?.id || slugify(title);
+    const shortSummary = post?.summary || post?.overview || '';
+    const examName = post?.metadata?.exam || post?.exam || title;
+    const authority = post?.metadata?.recruitmentAuthority || post?.metadata?.organization || post?.organization || 'Official recruitment authority';
+
+    return {
+        id: slug,
+        slug,
+        title,
+        group: post?.group || groupName,
+        summary: shortSummary,
+        searchText: `${title} ${groupName} ${examName}`.toLowerCase(),
+        metadata: {
+            exam: examName,
+            recruitmentAuthority: authority,
+            jobProfile: post?.metadata?.jobProfile || post?.profile || title,
+            careerGrowth: post?.metadata?.careerGrowth || 'Career progression follows the official service rules and recruitment notification.',
+            currentRecruitment: post?.metadata?.currentRecruitment || 'Check the official notification for the latest cycle.',
+            source: post?.metadata?.source || post?.source || 'https://www.india.gov.in/',
+        },
+    };
+};
+
+const normalizeLightweightCategory = (category) => {
+    if (!category) return category;
+
+    return {
+        ...category,
+        groups: (category.groups || []).map((group) => ({
+            ...group,
+            posts: (group.posts || []).map((post) => normalizeLightweightPost(post, group.name)),
+        })),
+    };
+};
+
+const railwayLightweightPosts = [
+    makeLightweightPost('RRB NTPC Junior Clerk', 'Non-Technical', 'Railway clerical post for Class 12 pass candidates with typing and office support work.'),
+    makeLightweightPost('RRB Station Master', 'Non-Technical', 'Graduate-level station operations and train movement control post with aptitude and safety focus.'),
+    makeLightweightPost('RRB ALP (Assistant Loco Pilot)', 'Technical & Level 1', 'Technical railway operation role for ITI or diploma holders in locomotive running and maintenance.'),
+    makeLightweightPost('RRB Group D (Level 1)', 'Technical & Level 1', 'Level 1 housekeeping and support role with CBT, physical test and department-based operational work.'),
+];
+
 // Build initial categories array with police, railway, ssc, upsc
 // Expanded categories will be loaded dynamically when needed
 const initialCategories = [
@@ -127,192 +196,11 @@ const initialCategories = [
         groups: [
             {
                 name: 'Non-Technical',
-                posts: [
-                    mkDetail({
-                        title: 'RRB NTPC Junior Clerk',
-                        overview:
-                            'Junior Clerk cum Typist is a Level 2 non-technical popular category post under the Railway Recruitment Board. Selected candidates handle office correspondence, records and ticketing support in divisional offices.',
-                        eligibility: [
-                            'Age: 18 to 30 years.',
-                            'Education: Class 12 pass in any stream.',
-                            'Typing proficiency of 30 wpm in English or 25 wpm in Hindi.',
-                        ],
-                        pattern: [
-                            ['CBT 1', 'Maths, Reasoning, General Awareness', '100 questions / 90 min'],
-                            ['CBT 2', 'Higher level objective test', '120 questions / 90 min'],
-                            ['Stage 3', 'Typing Skill Test', 'Qualifying'],
-                            ['Stage 4', 'Document verification and medical', 'Qualifying'],
-                        ],
-                        syllabus: [
-                            'Mathematics: number system, percentage, time and work, mensuration',
-                            'General intelligence and reasoning: analogies, syllogism, statement conclusion',
-                            'General awareness: current events, Indian railways, science and technology',
-                            'Basic computer knowledge and general science up to Class 10',
-                        ],
-                        process: [
-                            'Apply on the regional RRB website against the centralised notification.',
-                            'Select post preference and RRB zone at the time of application.',
-                            'Pay INR 500 (general) or INR 250 (reserved), partly refunded after appearing in CBT 1.',
-                            'Track application status and download e-call letter.',
-                        ],
-                        dates: [
-                            ['Centralised notification', 'September'],
-                            ['Application window', 'September to October'],
-                            ['CBT 1', 'February to March'],
-                            ['CBT 2', 'June'],
-                            ['Final merit list', 'October'],
-                        ],
-                        salary: [
-                            'Pay Level 2, basic pay INR 19,900 per month.',
-                            'Gross salary about INR 30,000 to INR 34,000 by city class.',
-                            'Free railway passes for family, medical facility in railway hospitals.',
-                        ],
-                        resources: [
-                            'RRB NTPC previous year CBT papers',
-                            'Typing test practice software list',
-                            'Railway general awareness notes',
-                        ],
-                    }),
-                    mkDetail({
-                        title: 'RRB Station Master',
-                        overview:
-                            'Station Master, officially Assistant Station Master, controls train movement, signalling and safety at a station. It is the most competitive Level 6 post in the NTPC graduate category.',
-                        eligibility: [
-                            'Age: 18 to 33 years.',
-                            'Education: Bachelor degree in any discipline.',
-                            'Medical standard A2 with normal colour vision and hearing.',
-                        ],
-                        pattern: [
-                            ['CBT 1', 'Screening test', '100 questions / 90 min'],
-                            ['CBT 2', 'Merit deciding objective test', '120 questions / 90 min'],
-                            ['Stage 3', 'Computer Based Aptitude Test', '42 marks minimum required'],
-                            ['Stage 4', 'Document verification and A2 medical', 'Qualifying'],
-                        ],
-                        syllabus: [
-                            'Mathematics up to Class 12 arithmetic and algebra',
-                            'General intelligence, reasoning and decision making',
-                            'General awareness with emphasis on railways and current affairs',
-                            'Aptitude battery: memory, concentration, perceptual speed, spatial ability',
-                        ],
-                        process: [
-                            'Register once on the RRB portal and apply for the graduate level posts.',
-                            'Give correct post preference order because allotment follows merit and preference.',
-                            'Appear for CBT 1, CBT 2 and the aptitude test as scheduled.',
-                            'Complete document verification with original certificates.',
-                        ],
-                        dates: [
-                            ['Notification released', 'September'],
-                            ['CBT 1', 'February'],
-                            ['CBT 2', 'June'],
-                            ['Aptitude test', 'August'],
-                            ['Appointment letters', 'December'],
-                        ],
-                        salary: [
-                            'Pay Level 6, basic pay INR 35,400 per month.',
-                            'Gross salary about INR 55,000 including running and night duty allowance.',
-                            'Railway quarters at the station, free passes and NPS pension.',
-                        ],
-                        resources: [
-                            'Aptitude test mock batteries',
-                            'Station working rules primer',
-                            'Ten year CBT 2 solved papers',
-                        ],
-                    }),
-                ],
+                posts: railwayLightweightPosts.filter((post) => post.group === 'Non-Technical'),
             },
             {
                 name: 'Technical & Level 1',
-                posts: [
-                    mkDetail({
-                        title: 'RRB ALP (Assistant Loco Pilot)',
-                        overview:
-                            'Assistant Loco Pilots operate locomotives along with the loco pilot and are recruited from ITI and diploma holders in mechanical, electrical and automobile trades.',
-                        eligibility: [
-                            'Age: 18 to 30 years.',
-                            'Education: Class 10 plus ITI in a notified trade, or three year diploma in engineering.',
-                            'Medical standard A1: distant vision 6/6 with normal colour perception.',
-                        ],
-                        pattern: [
-                            ['CBT 1', 'Common screening test', '75 questions / 60 min'],
-                            ['CBT 2 Part A', 'Maths, Reasoning, General Science', '100 questions / 90 min'],
-                            ['CBT 2 Part B', 'Trade specific questions', '75 questions / 60 min, qualifying'],
-                            ['CBAT', 'Computer Based Aptitude Test', 'Merit component'],
-                        ],
-                        syllabus: [
-                            'Mathematics, reasoning and general science up to Class 10',
-                            'Basic electrical and mechanical engineering fundamentals',
-                            'Trade syllabus as per NCVT ITI curriculum',
-                            'Aptitude: intelligence, personality, memory, concentration tests',
-                        ],
-                        process: [
-                            'Apply against the centralised ALP and technician notification.',
-                            'Choose trade and zone preferences.',
-                            'Upload ITI or diploma certificate and appear for all stages.',
-                            'Clear A1 medical before appointment.',
-                        ],
-                        dates: [
-                            ['Notification released', 'January'],
-                            ['CBT 1', 'May'],
-                            ['CBT 2', 'August'],
-                            ['CBAT', 'October'],
-                            ['Result', 'December'],
-                        ],
-                        salary: [
-                            'Pay Level 2, basic pay INR 19,900 rising quickly with running allowance.',
-                            'Gross salary about INR 35,000 to INR 40,000 with kilometre allowance.',
-                            'Promotion to Loco Pilot Goods, Passenger, Mail and Express.',
-                        ],
-                        resources: [
-                            'Trade wise ALP question banks',
-                            'CBAT practice sets',
-                            'A1 medical standards guide',
-                        ],
-                    }),
-                    mkDetail({
-                        title: 'RRB Group D (Level 1)',
-                        overview:
-                            'Group D covers track maintainer, pointsman, assistant in various departments and helper posts. It is the largest railway recruitment drive by vacancy count.',
-                        eligibility: [
-                            'Age: 18 to 33 years.',
-                            'Education: Class 10 pass or ITI or National Apprenticeship Certificate.',
-                            'Physical efficiency: lifting and carrying 35 kg for 100 metres in 2 minutes (male).',
-                        ],
-                        pattern: [
-                            ['CBT', 'Single computer based test', '100 questions / 90 min'],
-                            ['PET', 'Physical Efficiency Test', 'Qualifying'],
-                            ['Stage 3', 'Document verification', 'Qualifying'],
-                            ['Stage 4', 'Medical examination', 'Qualifying'],
-                        ],
-                        syllabus: [
-                            'General science: physics, chemistry and life science of Class 10',
-                            'Mathematics: arithmetic, algebra, geometry basics',
-                            'General intelligence and reasoning',
-                            'General awareness and current affairs',
-                        ],
-                        process: [
-                            'Apply online during the notified window on the RRB regional site.',
-                            'Fee of INR 500 for general with INR 400 refunded after appearing.',
-                            'Download city intimation slip and admit card.',
-                            'Appear for CBT, then PET as called.',
-                        ],
-                        dates: [
-                            ['Notification released', 'December'],
-                            ['Application closes', 'January'],
-                            ['CBT', 'April to June (multi shift)'],
-                            ['PET', 'September'],
-                        ],
-                        salary: [
-                            'Pay Level 1, basic pay INR 18,000 per month.',
-                            'Gross salary about INR 26,000 to INR 30,000.',
-                            'Free passes, medical care, uniform and departmental promotion after three years.',
-                        ],
-                        resources: [
-                            'Group D previous year shift papers',
-                            'PET training plan',
-                            'Class 10 science revision notes',
-                        ],
-                    }),
-                ],
+                posts: railwayLightweightPosts.filter((post) => post.group === 'Technical & Level 1'),
             },
         ],
     },
@@ -711,6 +599,26 @@ const initialCategories = [
     },
 ];
 
+const postDetailCache = new Map();
+const postDetailLoaders = {
+    railway: {
+        'rrb-ntpc-junior-clerk': () => import('./posts/railway/rrb-ntpc-junior-clerk.js'),
+        'rrb-station-master': () => import('./posts/railway/rrb-station-master.js'),
+        'rrb-alp-assistant-loco-pilot': () => import('./posts/railway/rrb-alp-assistant-loco-pilot.js'),
+        'rrb-group-d-level-1': () => import('./posts/railway/rrb-group-d-level-1.js'),
+    },
+};
+
+function getExplicitPostFromGovernmentData(categorySlug, postSlug) {
+    const categoryEntry = categories.find((entry) => entry.slug === categorySlug);
+    if (categoryEntry) {
+        const matches = getPosts(categoryEntry).find((post) => (post.slug || slugify(post.title)) === postSlug || slugify(post.title) === postSlug);
+        if (matches) return matches;
+    }
+
+    return null;
+}
+
 // Reference to the complete categories array (built as data loads)
 let categories = [...initialCategories];
 
@@ -723,28 +631,27 @@ async function loadAndMergeExpandedData() {
     if (loadedData.expanded && loadedData.additions) {
         return categories;
     }
-    
+
     try {
         const governmentData = await import('./governmentData');
-        
-        // Load and merge expanded categories (if not already loaded)
+
         if (!loadedData.expanded && governmentData.expandedCategories) {
-            categories.push(...governmentData.expandedCategories);
+            const metadataOnly = governmentData.expandedCategories.map((category) => normalizeLightweightCategory(category));
+            categories.push(...metadataOnly);
             loadedData.expanded = true;
         }
-        
-        // Load and merge category additions (if not already loaded)
+
         if (!loadedData.additions && governmentData.categoryAdditions) {
             Object.entries(governmentData.categoryAdditions).forEach(([slug, posts]) => {
                 const category = categories.find((item) => item.slug === slug);
                 if (category) {
                     if (!Array.isArray(posts) || posts.length === 0) return;
                     const existingTitles = new Set(category.groups.flatMap((group) => group.posts.map((post) => post.title)));
-                    const uniquePosts = posts.filter((post) => !existingTitles.has(post.title));
+                    const uniquePosts = posts
+                        .map((post) => normalizeLightweightPost(post, 'Additional official routes'))
+                        .filter((post) => !existingTitles.has(post.title));
                     if (uniquePosts.length === 0) return;
-                    category.groups = slug === 'railway'
-                        ? posts
-                        : [...category.groups, { name: 'Additional official routes', posts: uniquePosts }];
+                    category.groups = [...category.groups, { name: 'Additional official routes', posts: uniquePosts }];
                 }
             });
             loadedData.additions = true;
@@ -752,7 +659,7 @@ async function loadAndMergeExpandedData() {
     } catch (error) {
         console.error('Failed to load expanded category data:', error);
     }
-    
+
     return categories;
 }
 
@@ -795,12 +702,6 @@ export const navCategories = [
     'Other Government Jobs',
 ];
 
-export const slugify = (s) =>
-    s
-        .toLowerCase()
-        .replace(/[^a-z0-9]+/g, '-')
-        .replace(/(^-|-$)/g, '');
-
 /**
  * Get a category by slug
  * Main categories return immediately, expanded categories may not be available until loaded
@@ -814,7 +715,63 @@ export const getCategory = (slug) => {
 export const getPosts = (cat) => cat ? cat.groups.flatMap((g) => g.posts) : [];
 
 export const findPost = (cat, postSlug) =>
-    getPosts(cat).find((p) => slugify(p.title) === postSlug);
+    getPosts(cat).find((p) => (p.slug || slugify(p.title)) === postSlug || slugify(p.title) === postSlug);
+
+export async function loadPostDetail(categorySlug, postSlug) {
+    if (!categorySlug || !postSlug) return null;
+
+    const key = `${categorySlug}:${postSlug}`;
+    if (postDetailCache.has(key)) {
+        return postDetailCache.get(key);
+    }
+
+    const loader = postDetailLoaders[categorySlug]?.[postSlug];
+    if (loader) {
+        try {
+            const module = await loader();
+            const detail = module.default || module;
+            if (detail) {
+                postDetailCache.set(key, detail);
+            }
+            return detail || null;
+        } catch (error) {
+            console.error(`Failed to load ${categorySlug} post ${postSlug}:`, error);
+            return null;
+        }
+    }
+
+    try {
+        const governmentData = await import('./governmentData');
+        const fullCategorieEntries = [
+            ...(governmentData.expandedCategories || []),
+            ...(governmentData.categoryAdditions ? Object.entries(governmentData.categoryAdditions).map(([slug, posts]) => ({ slug, groups: [{ name: 'Additional official routes', posts }] })) : []),
+        ];
+
+        const categoryMatch = fullCategorieEntries.find((entry) => entry.slug === categorySlug);
+        if (!categoryMatch) {
+            return getExplicitPostFromGovernmentData(categorySlug, postSlug);
+        }
+
+        let foundPost = null;
+        for (const group of categoryMatch.groups || []) {
+            const exact = (group.posts || []).find((post) => (post.slug || slugify(post.title)) === postSlug || slugify(post.title) === postSlug);
+            if (exact) {
+                foundPost = exact;
+                break;
+            }
+        }
+
+        if (foundPost) {
+            postDetailCache.set(key, foundPost);
+            return foundPost;
+        }
+
+        return getExplicitPostFromGovernmentData(categorySlug, postSlug);
+    } catch (error) {
+        console.error(`Failed to resolve ${categorySlug} post ${postSlug} from governmentData:`, error);
+        return null;
+    }
+}
 
 // Export the categories reference (will be updated as data loads)
 export { categories };
