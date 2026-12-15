@@ -6756,3 +6756,220 @@
 ## 2026-09-02 05:17:14.214Z click
 - element: {"tag":"button","role":null,"ariaLabel":"Open website menu","name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Menu"}
 
+## 2026-12-14 11:10:38.260Z load
+- url: http://localhost:3000/jobs/upsc/ifs-indian-forest-service
+
+## 2026-12-14 11:10:55.215Z load
+- url: http://localhost:3000/jobs/upsc/ifs-indian-forest-service
+
+## 2026-12-14 11:10:56.312Z click
+- element: {"tag":"button","role":null,"ariaLabel":"Open UPSC posts sidebar","name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"UPSC"}
+
+## 2026-12-14 11:10:58.540Z click
+- element: {"tag":"button","role":null,"ariaLabel":"Open website menu","name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Menu"}
+
+## 2026-12-14 11:11:08.651Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
+
+## 2026-12-14 11:11:08.652Z navigate
+- url: http://localhost:3000/jobs/railway
+- via: pushState
+
+## 2026-12-14 11:11:09.640Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Commercial Cum Ticket Clerk"}
+
+## 2026-12-14 11:11:09.641Z navigate
+- url: http://localhost:3000/jobs/railway/commercial-cum-ticket-clerk
+- via: pushState
+
+## 2026-12-14 11:11:10.371Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Junior Clerk Cum Typist"}
+
+## 2026-12-14 11:11:10.372Z navigate
+- url: http://localhost:3000/jobs/railway/junior-clerk-cum-typist
+- via: pushState
+
+## 2026-12-14 11:11:10.870Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Accounts Clerk Cum Typist"}
+
+## 2026-12-14 11:11:10.871Z navigate
+- url: http://localhost:3000/jobs/railway/accounts-clerk-cum-typist
+- via: pushState
+
+## 2026-12-14 11:11:22.468Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"About"}
+
+## 2026-12-14 11:11:22.469Z navigate
+- url: http://localhost:3000/about
+- via: pushState
+
+## 2026-12-14 11:11:23.097Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Disclaimer"}
+
+## 2026-12-14 11:11:23.098Z navigate
+- url: http://localhost:3000/disclaimer
+- via: pushState
+
+## 2026-12-14 11:15:37.327Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
+
+## 2026-12-14 11:15:37.327Z navigate
+- url: http://localhost:3000/jobs/railway
+- via: pushState
+
+## 2026-12-14 11:15:40.776Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"RojgarPathSarkari Naukri Guide"}
+
+## 2026-12-14 11:15:40.777Z navigate
+- url: http://localhost:3000/
+- via: pushState
+
+## 2026-12-14 11:15:42.037Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
+
+## 2026-12-14 11:15:42.038Z navigate
+- url: http://localhost:3000/jobs/railway
+- via: pushState
+
+## 2026-12-14 11:15:52.131Z click
+- element: {"tag":"button","role":null,"ariaLabel":"Open Railway posts sidebar","name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
+
+## 2026-12-14 11:15:54.861Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Commercial Cum Ticket Clerk"}
+
+## 2026-12-14 11:15:54.863Z navigate
+- url: http://localhost:3000/jobs/railway/commercial-cum-ticket-clerk
+- via: pushState
+
+## 2026-12-14 11:16:03.877Z click
+- element: {"tag":"button","role":null,"ariaLabel":"Open Railway posts sidebar","name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
+
+## 2026-12-14 11:16:04.882Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"RRB NTPC"}
+
+## 2026-12-14 11:16:04.883Z navigate
+- url: http://localhost:3000/jobs/railway/rrb-ntpc
+- via: pushState
+
+## 2026-12-14 11:18:36.422Z click
+- element: {"tag":"button","role":null,"ariaLabel":"Open Railway posts sidebar","name":null,"type":"button","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
+
+## 2026-12-14 11:22:14.930Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Home"}
+
+## 2026-12-14 11:22:14.931Z navigate
+- url: http://localhost:3000/
+- via: pushState
+
+## 2026-12-14 11:22:15.841Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"About"}
+
+## 2026-12-14 11:22:15.842Z navigate
+- url: http://localhost:3000/about
+- via: pushState
+
+## 2026-12-14 11:22:17.586Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Contact"}
+
+## 2026-12-14 11:22:17.587Z navigate
+- url: http://localhost:3000/contact
+- via: pushState
+
+## 2026-12-14 11:22:18.269Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Disclaimer"}
+
+## 2026-12-14 11:22:18.270Z navigate
+- url: http://localhost:3000/disclaimer
+- via: pushState
+
+## 2026-12-14 11:22:21.204Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Sign In"}
+
+## 2026-12-14 11:22:21.205Z navigate
+- url: http://localhost:3000/login
+- via: pushState
+
+## 2026-12-14 11:22:22.431Z click
+- element: {"tag":"div","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"EmailPasswordLogin (coming soon)"}
+
+## 2026-12-14 11:22:24.658Z click
+- element: {"tag":"span","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Banking"}
+
+## 2026-12-14 11:22:25.080Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"SSC"}
+
+## 2026-12-14 11:22:25.081Z navigate
+- url: http://localhost:3000/jobs/ssc
+- via: pushState
+
+## 2026-12-14 11:22:25.611Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"UPSC"}
+
+## 2026-12-14 11:22:25.612Z navigate
+- url: http://localhost:3000/jobs/upsc
+- via: pushState
+
+## 2026-12-14 11:22:26.331Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police"}
+
+## 2026-12-14 11:22:26.333Z navigate
+- url: http://localhost:3000/jobs/police
+- via: pushState
+
+## 2026-12-14 11:22:26.754Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
+
+## 2026-12-14 11:22:26.755Z navigate
+- url: http://localhost:3000/jobs/railway
+- via: pushState
+
+## 2026-12-14 11:22:27.537Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"RojgarPathSarkari Naukri Guide"}
+
+## 2026-12-14 11:22:27.538Z navigate
+- url: http://localhost:3000/
+- via: pushState
+
+## 2026-12-14 11:22:29.309Z click
+- element: {"tag":"div","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"/RRB NTPC 2024 notification live/SSC CGL Tier 2 admit card released/UPSC CSE prelims answer key published/Delhi Police SI physical test schedule out/State Police Constable 8,200 vacancies/RRB NTPC 2024 notification live/SSC CGL Tier 2 admit card released/UPSC CSE prelims answer key published/Delhi Police SI physical test schedule out/State Police Constable 8,200 vacancies"}
+
+## 2026-12-14 11:22:29.706Z click
+- element: {"tag":"div","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Sarkari Naukri ReferenceEvery government exam,documentedstep by step.Eligibility, exam pattern, syllabus, application process, important dates and pay level for central and state government posts, written in plain language and organised like a manual.Start with Police jobs Browse SSC examsMost read this weekPolice ConstablePoliceRRB NTPCRailwaySSC CGLSSCIAS - Civil Services ExamUPSCIBPS PO / Management TraineeBankingNDA and Naval Academy Officer EntryDefenceCTET Paper I and Paper IITeachingIndia Post Gramin Dak SevakPostalDRDO Scientist BDRDOISRO Scientist / Engineer SCISROPSU Engineer through GATEPSUCivil Judge / Judicial ServiceJudiciaryGovernment Junior EngineerTechnical JobsNursing OfficerMedical JobsJunior Assistant / ClerkClerk JobsState Government Assistant / ClerkState GovernmentGovernment Jobs after 10th, 12th, ITI or GraduationOther Government Jobs"}
+
+## 2026-12-14 11:22:30.712Z click
+- element: {"tag":"div","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"/RRB NTPC 2024 notification live/SSC CGL Tier 2 admit card released/UPSC CSE prelims answer key published/Delhi Police SI physical test schedule out/State Police Constable 8,200 vacancies/RRB NTPC 2024 notification live/SSC CGL Tier 2 admit card released/UPSC CSE prelims answer key published/Delhi Police SI physical test schedule out/State Police Constable 8,200 vacancies"}
+
+## 2026-12-14 11:22:31.431Z click
+- element: {"tag":"div","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"/RRB NTPC 2024 notification live/SSC CGL Tier 2 admit card released/UPSC CSE prelims answer key published/Delhi Police SI physical test schedule out/State Police Constable 8,200 vacancies/RRB NTPC 2024 notification live/SSC CGL Tier 2 admit card released/UPSC CSE prelims answer key published/Delhi Police SI physical test schedule out/State Police Constable 8,200 vacancies"}
+
+## 2026-12-14 11:22:31.768Z click
+- element: {"tag":"div","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Sarkari Naukri ReferenceEvery government exam,documentedstep by step.Eligibility, exam pattern, syllabus, application process, important dates and pay level for central and state government posts, written in plain language and organised like a manual.Start with Police jobs Browse SSC examsMost read this weekPolice ConstablePoliceRRB NTPCRailwaySSC CGLSSCIAS - Civil Services ExamUPSCIBPS PO / Management TraineeBankingNDA and Naval Academy Officer EntryDefenceCTET Paper I and Paper IITeachingIndia Post Gramin Dak SevakPostalDRDO Scientist BDRDOISRO Scientist / Engineer SCISROPSU Engineer through GATEPSUCivil Judge / Judicial ServiceJudiciaryGovernment Junior EngineerTechnical JobsNursing OfficerMedical JobsJunior Assistant / ClerkClerk JobsState Government Assistant / ClerkState GovernmentGovernment Jobs after 10th, 12th, ITI or GraduationOther Government Jobs"}
+
+## 2026-12-14 11:22:38.098Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
+
+## 2026-12-14 11:22:38.100Z navigate
+- url: http://localhost:3000/jobs/railway
+- via: pushState
+
+## 2026-12-14 11:23:05.611Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Police"}
+
+## 2026-12-14 11:23:05.612Z navigate
+- url: http://localhost:3000/jobs/police
+- via: pushState
+
+## 2026-12-14 11:23:06.436Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"UPSC"}
+
+## 2026-12-14 11:23:06.437Z navigate
+- url: http://localhost:3000/jobs/upsc
+- via: pushState
+
+## 2026-12-14 11:23:07.125Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
+
+## 2026-12-14 11:23:07.126Z navigate
+- url: http://localhost:3000/jobs/railway
+- via: pushState
+
