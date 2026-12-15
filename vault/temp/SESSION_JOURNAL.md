@@ -6973,3 +6973,88 @@
 - url: http://localhost:3000/jobs/railway
 - via: pushState
 
+## 2026-12-15 09:25:30.642Z load
+- url: http://localhost:3000/
+
+## 2026-12-15 09:25:30.726Z navigate
+- url: http://localhost:3000/
+- via: replaceState
+
+## 2026-12-15 09:25:38.922Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
+
+## 2026-12-15 09:25:38.923Z navigate
+- url: http://localhost:3000/jobs/railway
+- via: pushState
+
+## 2026-12-15 09:25:40.673Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"RRB NTPC"}
+
+## 2026-12-15 09:25:40.674Z navigate
+- url: http://localhost:3000/jobs/railway/rrb-ntpc
+- via: pushState
+
+## 2026-12-15 09:26:04.569Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Commercial Cum Ticket Clerk"}
+
+## 2026-12-15 09:26:04.570Z navigate
+- url: http://localhost:3000/jobs/railway/commercial-cum-ticket-clerk
+- via: pushState
+
+## 2026-12-15 09:26:07.087Z click
+- element: {"tag":"p","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Commercial Cum Ticket Clerk is an RRB NTPC undergraduate post involving passenger-facing commercial and ticketing-related work at railway stations. The exact duties, posting and service conditions are governed by the applicable railway rules and recruitment notification."}
+
+## 2026-12-15 09:26:18.744Z click
+- element: {"tag":"p","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Commercial Cum Ticket Clerk is an RRB NTPC undergraduate post involving passenger-facing commercial and ticketing-related work at railway stations. The exact duties, posting and service conditions are governed by the applicable railway rules and recruitment notification."}
+
+## 2026-12-15 09:26:21.346Z click
+- element: {"tag":"article","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Home/Railway/Commercial Cum Ticket ClerkCommercial Cum Ticket ClerkRRB and RRC recruitment across technical, non-technical and Level 1 posts.Commercial Cum Ticket Clerk is an RRB NTPC undergraduate post involving passenger-facing commercial and ticketing-related work at railway stations. The exact duties, posting and service conditions are governed by the applicable railway rules and recruitment notification.Quick Facts: Commercial Cum Ticket ClerkFieldDetailsPostCommercial Cum Ticket ClerkRecruitmentRRB NTPC - UndergraduateRecruitment AuthorityRailway Recruitment Boards (RRBs)MinistryMinistry of Railways, Government of IndiaPay LevelLevel 3Initial Basic PayRs 21,700Medical StandardB-2Minimum Qualification12th (+2) or equivalentTyping TestNot applicable to Commercial Cum Ticket ClerkSelectionCBT 1 -> CBT 2 -> Document Verification -> Medical ExaminationSource: Official RRB notices and CEN 07/2025 (NTPC Undergraduate) documents.Last verified: 2026-08-25Recruitment-specific details can changeThis page contains evergreen information about the Commercial Cum Ticket Clerk post. Vacancy, application dates, age limits applicable to a particular cycle, fees, exam schedules and other recruitment-specific details must always be verified against the latest RRB notification.What Is Commercial Cum Ticket Clerk?Commercial Cum Ticket Clerk is a passenger-facing commercial post in the NTPC undergraduate stream when notified under RRB CEN. The role supports ticketing counters and related commercial processes in railway working environments such as station booking offices and connected commercial units.The post exists to support passenger ticketing flow, basic commercial transaction handling, records required under railway commercial rules, and on-ground passenger guidance connected with ticketing and station travel processes.Employees may handle ticketing-related public dealing, cash or transaction records as assigned, and procedural compliance work. Scope and workload vary by posti..."}
+
+## 2026-12-15 09:42:21.630Z load
+- url: http://localhost:3000/
+
+## 2026-12-15 09:42:21.679Z navigate
+- url: http://localhost:3000/
+- via: replaceState
+
+## 2026-12-15 09:42:28.133Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Railway"}
+
+## 2026-12-15 09:42:28.136Z navigate
+- url: http://localhost:3000/jobs/railway
+- via: pushState
+
+## 2026-12-15 09:50:43.786Z click
+- element: {"tag":"ul","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"RailwayPoliceUPSCSSCBankingDefenceTeachingPostalPSUDRDOISROJudiciaryState GovernmentTechnical JobsMedical JobsClerk JobsOther Government Jobs"}
+
+## 2026-12-15 09:50:44.654Z click
+- element: {"tag":"span","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"PSU"}
+
+## 2026-12-15 09:50:45.319Z click
+- element: {"tag":"span","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"PSU"}
+
+## 2026-12-15 09:51:17.651Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Sign In"}
+
+## 2026-12-15 09:51:17.653Z navigate
+- url: http://localhost:3000/login
+- via: pushState
+
+## 2026-12-15 09:51:21.933Z navigate
+- url: http://localhost:3000/jobs/railway
+- via: popstate
+
+## 2026-12-15 09:51:39.840Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Commercial Cum Ticket Clerk"}
+
+## 2026-12-15 09:51:39.841Z navigate
+- url: http://localhost:3000/jobs/railway/commercial-cum-ticket-clerk
+- via: pushState
+
+## 2026-12-15 09:51:41.265Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"RRB NTPC"}
+
+## 2026-12-15 09:51:41.267Z navigate
+- url: http://localhost:3000/jobs/railway/rrb-ntpc
+- via: pushState
+
