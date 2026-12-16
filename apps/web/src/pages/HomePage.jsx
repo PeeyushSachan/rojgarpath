@@ -4,15 +4,9 @@ import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import SiteChrome from '@/components/SiteChrome';
 import Reveal from '@/components/Reveal';
-import { categories, getPosts, slugify } from '@/data/jobs';
+import { categories, featuredGuides as featured, getPosts, slugify } from '@/data/jobs';
 
-const ticker = [
-    'RRB NTPC 2024 notification live',
-    'SSC CGL Tier 2 admit card released',
-    'UPSC CSE prelims answer key published',
-    'Delhi Police SI physical test schedule out',
-    'State Police Constable 8,200 vacancies',
-];
+const guideCount = categories.reduce((total, category) => total + getPosts(category).length, 0);
 
 export default function HomePage() {
     return (
@@ -21,17 +15,17 @@ export default function HomePage() {
                 <title>RojgarPath - Indian Government Jobs, Exams and Syllabus Guide</title>
                 <meta
                     name="description"
-                    content="Sarkari Naukri reference for Indian government jobs: Police, Railway, SSC and UPSC eligibility, exam pattern, syllabus, salary, important dates and application process."
+                    content="Compare eligibility, exam patterns, syllabuses and pay for Railway, SSC, UPSC, banking, teaching and state government jobs with links to official notices."
                 />
             </Helmet>
 
             <div className="overflow-hidden border-b border-[#0b2b5b]/10 bg-[#0b2b5b] py-2 text-white">
                 <div className="flex w-max animate-[marquee_28s_linear_infinite] gap-10 pr-10 motion-reduce:animate-none">
-                    {[...ticker, ...ticker].map((t, i) => (
-                        <span key={`${t}-${i}`} className="whitespace-nowrap text-sm">
+                    {[...featured, ...featured].map(({ title, to }, i) => (
+                        <Link key={`${to}-${i}`} to={to} className="whitespace-nowrap text-sm hover:underline">
                             <span className="mr-2 text-[#f0a04b]">/</span>
-                            {t}
-                        </span>
+                            {title}
+                        </Link>
                     ))}
                 </div>
             </div>
@@ -47,8 +41,8 @@ export default function HomePage() {
                             Sarkari Naukri Reference
                         </p>
                         <h1 className="mt-4 font-display text-4xl font-bold leading-[1.08] text-[#0b2b5b] sm:text-5xl lg:text-6xl">
-                            Every government exam,
-                            <span className="relative ml-2 inline-block">
+                            Government exams,{' '}
+                            <span className="relative inline-block">
                                 documented
                                 <span
                                     aria-hidden="true"
@@ -59,8 +53,8 @@ export default function HomePage() {
                             step by step.
                         </h1>
                         <p className="mt-5 max-w-[58ch] text-[16px] leading-7 text-slate-600">
-                            Eligibility, exam pattern, syllabus, application process, important dates and pay level for
-                            central and state government posts, written in plain language and organised like a manual.
+                            Compare eligibility, pay and exam patterns across {guideCount} guides.
+                            Each guide names its recruitment cycle. Check the official notice for current application dates.
                         </p>
                         <div className="mt-8 flex flex-wrap gap-3">
                             <Link
@@ -81,22 +75,21 @@ export default function HomePage() {
                     <Reveal delay={0.15}>
                         <div className="rounded-lg border border-slate-200 bg-white p-5 shadow-[0_18px_40px_-24px_rgba(11,43,91,0.45)]">
                             <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">
-                                Most read this week
+                                Popular exam guides
                             </p>
                             <ul className="mt-4 divide-y divide-slate-200">
-                                {categories.map((c) => {
-                                    const p = getPosts(c)[0];
+                                {featured.map(({ title, category, to }) => {
                                     return (
-                                        <li key={c.slug}>
+                                        <li key={to}>
                                             <Link
-                                                to={`/jobs/${c.slug}/${slugify(p.title)}`}
+                                                to={to}
                                                 className="group flex items-center justify-between gap-3 py-3"
                                             >
                                                 <span>
                                                     <span className="block text-sm font-semibold text-[#0b2b5b] group-hover:text-[#b8600f]">
-                                                        {p.title}
+                                                        {title}
                                                     </span>
-                                                    <span className="block text-xs text-slate-500">{c.name}</span>
+                                                    <span className="block text-xs text-slate-500">{category}</span>
                                                 </span>
                                                 <ArrowRight className="h-4 w-4 shrink-0 text-slate-400 transition-transform group-hover:translate-x-1 group-hover:text-[#e07b1f]" />
                                             </Link>
@@ -112,29 +105,34 @@ export default function HomePage() {
             <section className="mx-auto w-full max-w-[72rem] px-4 py-16">
                 <h2 className="font-display text-2xl font-bold text-[#0b2b5b] sm:text-3xl">Category handbooks</h2>
                 <p className="mt-2 max-w-[56ch] text-sm text-slate-600">
-                    Each handbook opens in a documentation layout with a sticky sidebar of posts inside that service.
+                    Choose a category to browse all its posts or open a guide directly.
                 </p>
                 <div className="mt-8 space-y-4">
                     {categories.map((c, i) => (
                         <Reveal key={c.slug} delay={i * 0.06}>
-                            <Link
-                                to={`/jobs/${c.slug}`}
-                                className="group flex flex-col gap-3 border-t border-slate-200 py-6 sm:flex-row sm:items-center sm:gap-8"
-                            >
+                            <div className="flex flex-col gap-3 border-t border-slate-200 py-6 sm:flex-row sm:items-center sm:gap-8">
                                 <span className="w-24 shrink-0 font-mono text-xs uppercase tracking-widest text-[#e07b1f]">
-                                    0{i + 1}
+                                    {String(i + 1).padStart(2, '0')}
                                 </span>
-                                <span className="min-w-0 flex-1">
-                                    <span className="block font-display text-xl font-bold text-[#0b2b5b] group-hover:text-[#b8600f]">
-                                        {c.name} Jobs
-                                    </span>
-                                    <span className="mt-1 block text-sm text-slate-600">{c.tagline}</span>
-                                    <span className="mt-2 block text-xs text-slate-500">
-                                        {getPosts(c).map((p) => p.title).join('  |  ')}
-                                    </span>
-                                </span>
-                                <ArrowRight className="h-5 w-5 shrink-0 text-slate-400 transition-transform group-hover:translate-x-1 group-hover:text-[#e07b1f]" />
-                            </Link>
+                                <div className="min-w-0 flex-1">
+                                    <Link to={`/jobs/${c.slug}`} className="group flex items-center gap-3 text-[#0b2b5b] hover:text-[#b8600f]">
+                                        <h3 className="font-display text-xl font-bold">{c.name.endsWith('Jobs') ? c.name : c.name + ' Jobs'}</h3>
+                                        <span className="shrink-0 text-xs text-slate-500">
+                                            {getPosts(c).length} {getPosts(c).length === 1 ? 'guide' : 'guides'}
+                                        </span>
+                                        <ArrowRight className="ml-auto h-5 w-5 shrink-0 text-slate-400 transition-transform group-hover:translate-x-1 group-hover:text-[#e07b1f]" />
+                                    </Link>
+                                    <p className="mt-1 text-sm text-slate-600">{c.tagline}</p>
+                                    <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-sm text-[#0b2b5b]">
+                                        {getPosts(c).slice(0, 4).map(post => (
+                                            <Link key={post.title} to={`/jobs/${c.slug}/${slugify(post.title)}`}
+                                                className="underline decoration-slate-300 underline-offset-4 hover:text-[#b8600f]">
+                                                {post.title}
+                                            </Link>
+                                        ))}
+                                    </div>
+                                </div>
+                            </div>
                         </Reveal>
                     ))}
                 </div>

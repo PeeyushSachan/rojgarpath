@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Search, ChevronDown, X, ShieldCheck } from 'lucide-react';
-import { categories, getPosts, slugify } from '@/data/jobs';
-import { organizations, states } from '@/data/governmentData';
+import { categories, featuredGuides, getPosts, slugify } from '@/data/jobs';
+import { organizations } from '@/data/governmentData';
 
 const generalLinks = [
     { to: '/', label: 'Home' },
@@ -11,17 +11,10 @@ const generalLinks = [
     { to: '/disclaimer', label: 'Disclaimer' },
 ];
 
-const siteSections = [
-    { to: '/', label: 'Latest Jobs' },
-    { to: '/', label: 'Results' },
-    { to: '/', label: 'Admit Card' },
-    { to: '/', label: 'States' },
-    { to: '/', label: 'Central Government' },
-    { to: '/', label: 'Practice' },
-    { to: '/', label: 'References' },
-    { to: '/', label: 'Exercises' },
-    { to: '/', label: 'Guides & Tutorials' },
-];
+const authorityPaths = {
+    rrb: 'railway', ibps: 'banking', rbi: 'banking/rbi-grade-b-officer',
+    'india-post': 'postal', kvs: 'teaching/kvs-teacher-recruitment',
+};
 
 export default function TopHeader() {
     const [query, setQuery] = useState('');
@@ -29,26 +22,24 @@ export default function TopHeader() {
     const [searchOpen, setSearchOpen] = useState(false);
     const navigate = useNavigate();
 
-    const results = query.trim().length > 1
+    const needle = query.trim().toLowerCase();
+    const results = needle.length > 1
         ? [
             ...categories.flatMap((c) => {
-            const needle = query.trim().toLowerCase();
-            const categoryMatch = `${c.name} ${c.tagline}`.toLowerCase().includes(needle);
-            return getPosts(c)
-                .filter((p) => categoryMatch || [p.title, p.overview, ...(p.eligibility || []), ...(p.syllabus || []), p.metadata?.exam, p.metadata?.organization]
-                    .filter(Boolean)
-                    .join(' ')
-                    .toLowerCase()
-                    .includes(needle))
-                .map((p) => ({ label: p.title, cat: c.name, to: `/jobs/${c.slug}/${slugify(p.title)}` }));
-            }),
-            ...states
-                .filter((state) => state.toLowerCase().includes(query.trim().toLowerCase()))
-                .map((state) => ({ label: `${state} Government Jobs`, cat: 'State Government', to: '/jobs/state-government' })),
+                const categoryMatch = c.name.toLowerCase().includes(needle);
+                return getPosts(c).flatMap(p => {
+                    const title = p.title.toLowerCase();
+                    const score = title === needle ? 3 : title.includes(needle) ? 2
+                        : p.searchText?.toLowerCase().includes(needle) ? 1 : 0;
+                    const text = [p.overview, p.eligibility, p.syllabus, p.metadata?.exam, p.metadata?.organization].join(' ');
+                    if (!score && !categoryMatch && !text.toLowerCase().includes(needle)) return [];
+                    return [{ label: p.title, cat: c.name, to: `/jobs/${c.slug}/${slugify(p.title)}`, score }];
+                });
+            }).sort((a, b) => b.score - a.score),
             ...organizations
                 .filter((organization) => organization.name.toLowerCase().includes(query.trim().toLowerCase()))
-                .map((organization) => ({ label: organization.name, cat: 'Official authority', to: '/jobs/other-government-jobs' })),
-        ].filter((result, index, all) => all.findIndex((item) => item.to === result.to && item.label === result.label) === index).slice(0, 8)
+                .map((organization) => ({ label: organization.name, cat: 'Official authority', to: '/jobs/' + (authorityPaths[organization.slug] || organization.slug) })),
+        ].filter((result, index, all) => all.findIndex((item) => item.to === result.to || item.label === result.label) === index).slice(0, 8)
         : [];
 
     const go = (to) => {
@@ -207,7 +198,7 @@ export default function TopHeader() {
 
             {/* Mobile/tablet general website menu drawer */}
             {menuOpen && (
-                <div className="border-t border-slate-200 bg-white min-[600px]:absolute min-[600px]:left-0 min-[600px]:right-0 min-[600px]:top-full lg:hidden">
+                <div className="max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-slate-200 bg-white min-[600px]:absolute min-[600px]:left-0 min-[600px]:right-0 min-[600px]:top-full lg:hidden">
                     <div className="mx-auto w-full max-w-[90rem] px-4 py-3">
                         <div className="mb-1 text-[11px] font-semibold uppercase tracking-wider text-slate-400">Quick Links</div>
                         {generalLinks.map((l) => (
@@ -228,15 +219,15 @@ export default function TopHeader() {
                             Login / Register
                         </Link>
 
-                        <div className="mb-1 mt-4 text-[11px] font-semibold uppercase tracking-wider text-slate-400">Sections</div>
-                        {siteSections.map((l) => (
+                        <div className="mb-1 mt-4 text-[11px] font-semibold uppercase tracking-wider text-slate-400">Popular exam guides</div>
+                        {featuredGuides.map(({ title, to }) => (
                             <Link
-                                key={l.label}
-                                to={l.to}
+                                key={to}
+                                to={to}
                                 onClick={() => setMenuOpen(false)}
                                 className="block rounded px-2 py-2.5 text-sm text-slate-700 hover:bg-slate-100"
                             >
-                                {l.label}
+                                {title}
                             </Link>
                         ))}
 

@@ -18,7 +18,7 @@ export default function SiteFooter() {
                         {categories.map((c) => (
                             <li key={c.slug}>
                                 <Link to={`/jobs/${c.slug}`} className="text-slate-600 hover:text-[#e07b1f]">
-                                    {c.name} Jobs
+                                    {c.name.endsWith('Jobs') ? c.name : c.name + ' Jobs'}
                                 </Link>
                             </li>
                         ))}

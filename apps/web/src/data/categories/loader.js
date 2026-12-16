@@ -1,3 +1,4 @@
+/* eslint-disable import/no-unresolved */
 // Lazy-loading category data manager
 // This file implements dynamic import of category-specific data to reduce initial bundle size
 

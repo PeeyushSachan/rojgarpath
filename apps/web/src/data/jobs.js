@@ -1,14 +1,5 @@
-// Lazy-loaded category data management
-// This enables code-splitting per category for better initial load performance
-
-// Cache for loaded category data to avoid re-fetching
-const categoryCache = new Map();
-
-// Track which data has been loaded to prevent duplicate loads
-const loadedData = {
-    expanded: false,
-    additions: false,
-};
+import { categoryAdditions, expandedCategories } from './governmentData.js';
+import { populateHandbooks } from './guides/index.js';
 
 const mkDetail = ({
     title,
@@ -57,8 +48,6 @@ const policePopularPost = (title, track = 'State or central police recruitment t
         ],
     });
 
-// Build initial categories array with police, railway, ssc, upsc
-// Expanded categories will be loaded dynamically when needed
 const initialCategories = [
     {
         slug: 'police',
@@ -415,6 +404,45 @@ const initialCategories = [
                             'Previous year CPO papers',
                         ],
                     }),
+                    mkDetail({
+                        title: 'SSC Sub Editor',
+                        overview:
+                            'The Sub Editor examination recruits candidates for editorial and publication-related posts in government organizations, newspapers and journals.',
+                        eligibility: [
+                            'Age: 18 to 27 years.',
+                            'Education: Graduate degree from recognized university.',
+                            'Typing Speed: 30 wpm Hindi / 35 wpm English required.',
+                            'Language: English and Hindi proficiency required.',
+                        ],
+                        pattern: [
+                            ['Tier 1', 'General Awareness, Numerical Aptitude, English Comprehension', '100 marks / 60 min'],
+                        ],
+                        syllabus: [
+                            'General awareness and current affairs',
+                            'Quantitative aptitude',
+                            'English comprehension and grammar',
+                        ],
+                        process: [
+                            'Apply via SSC one-time registration during the notified window.',
+                            'Complete the application form with required documents.',
+                            'Appear for the computer based exam and qualifying typing test.',
+                            'Clear document verification and join the post.',
+                        ],
+                        dates: [
+                            ['Notification released', 'Annual'],
+                            ['Exam', 'Following month after notification'],
+                            ['Result', 'Next year'],
+                        ],
+                        salary: [
+                            'Pay Level 4, basic pay INR 9,300 to INR 34,800 per month.',
+                            'Gross salary around INR 25,000 to INR 42,000 depending on posting.',
+                        ],
+                        resources: [
+                            'SSC Sub Editor previous year papers',
+                            'Typing practice material in Hindi and English',
+                            'General awareness current affairs',
+                        ],
+                    }),
                 ],
             },
             {
@@ -711,66 +739,24 @@ const initialCategories = [
     },
 ];
 
-// Reference to the complete categories array (built as data loads)
-let categories = [...initialCategories];
+// Build one complete index for the home page, search and direct job links.
+const categories = populateHandbooks([...initialCategories, ...expandedCategories].map(category => {
+    const additions = categoryAdditions[category.slug] || [];
+    const groups = (category.slug === 'railway' ? additions : category.groups)
+        .map(group => ({ ...group, posts: [...group.posts] }));
+    if (category.slug !== 'railway' && additions.length) {
+        const seen = new Set(groups.flatMap(group => group.posts.map(post => post.title)));
+        const posts = additions.filter(post => !seen.has(post.title));
+        if (posts.length) groups.push({ name: 'Additional official routes', posts });
+    }
+    return { ...category, groups };
+}));
 
-/**
- * Lazily load and merge expanded categories and additions
- * This allows code-splitting where governmentData is only loaded when needed
- * @returns {Promise<Array>} - Complete categories array
- */
-async function loadAndMergeExpandedData() {
-    if (loadedData.expanded && loadedData.additions) {
-        return categories;
-    }
-    
-    try {
-        const governmentData = await import('./governmentData');
-        
-        // Load and merge expanded categories (if not already loaded)
-        if (!loadedData.expanded && governmentData.expandedCategories) {
-            categories.push(...governmentData.expandedCategories);
-            loadedData.expanded = true;
-        }
-        
-        // Load and merge category additions (if not already loaded)
-        if (!loadedData.additions && governmentData.categoryAdditions) {
-            Object.entries(governmentData.categoryAdditions).forEach(([slug, posts]) => {
-                const category = categories.find((item) => item.slug === slug);
-                if (category) {
-                    if (!Array.isArray(posts) || posts.length === 0) return;
-                    const existingTitles = new Set(category.groups.flatMap((group) => group.posts.map((post) => post.title)));
-                    const uniquePosts = posts.filter((post) => !existingTitles.has(post.title));
-                    if (uniquePosts.length === 0) return;
-                    category.groups = slug === 'railway'
-                        ? posts
-                        : [...category.groups, { name: 'Additional official routes', posts: uniquePosts }];
-                }
-            });
-            loadedData.additions = true;
-        }
-    } catch (error) {
-        console.error('Failed to load expanded category data:', error);
-    }
-    
+// Compatibility for callers that also use the asynchronous post loader.
+export async function ensureCategoriesLoaded() {
     return categories;
 }
 
-/**
- * Ensures categories are fully loaded including expanded categories
- * Safe to call multiple times - subsequent calls return cached result
- * @returns {Promise<Array>} - Complete categories array
- */
-export async function ensureCategoriesLoaded() {
-    return loadAndMergeExpandedData();
-}
-
-/**
- * Get the current categories array
- * Note: Main categories (police, railway, ssc, upsc) are always available
- * Expanded categories are available after ensureCategoriesLoaded() is called
- * @returns {Array} - Current categories array (may not include all expanded categories)
- */
 export function getCategories() {
     return categories;
 }
@@ -801,20 +787,48 @@ export const slugify = (s) =>
         .replace(/[^a-z0-9]+/g, '-')
         .replace(/(^-|-$)/g, '');
 
-/**
- * Get a category by slug
- * Main categories return immediately, expanded categories may not be available until loaded
- * @param {string} slug - Category slug
- * @returns {Object|undefined} - Category object or undefined if not found
- */
 export const getCategory = (slug) => {
     return categories.find((c) => c.slug === slug);
 };
 
 export const getPosts = (cat) => cat ? cat.groups.flatMap((g) => g.posts) : [];
 
-export const findPost = (cat, postSlug) =>
-    getPosts(cat).find((p) => slugify(p.title) === postSlug);
+// Preserve existing links and support common short names for long post titles.
+const postAliases = new Map([
+    ['rrb-ntpc-junior-clerk', 'junior-clerk-cum-typist'],
+    ['rrb-station-master', 'station-master'],
+    ['rrb-ntpc-station-master', 'station-master'],
+    ['rrb-alp-assistant-loco-pilot', 'assistant-loco-pilot-alp'],
+    ['rrb-goods-train-manager', 'goods-train-manager'],
+    ['rrb-group-d', 'rrb-group-d-level-1'],
+    ['ssc-gd', 'ssc-gd-constable'],
+    ['ssc-mts', 'ssc-mts-and-havaldar'],
+    ['sbi-clerk', 'sbi-clerk-junior-associate'],
+    ['ibps-clerk', 'ibps-customer-service-associate-clerk'],
+    ['ibps-po', 'ibps-po-management-trainee'],
+    ['ibps-rrb-clerk', 'ibps-rrb-clerk-office-assistant'],
+    ['ibps-rrb-po', 'ibps-rrb-po-officer-scale-i'],
+    ['india-post-gds', 'india-post-gramin-dak-sevak'],
+    ['ctet', 'ctet-paper-i-and-paper-ii'],
+    ['ugc-net', 'ugc-net-jrf-and-assistant-professor'],
+]);
 
-// Export the categories reference (will be updated as data loads)
+export const findPost = (cat, postSlug) => {
+    const posts = getPosts(cat);
+    const match = posts.find((p) => slugify(p.title) === postSlug);
+    if (match) return match;
+    const alias = postAliases.get(postSlug);
+    return alias && posts.find((p) => slugify(p.title) === alias);
+};
+
+export const featuredGuides = [
+    ['banking', 'sbi-clerk'], ['railway', 'goods-train-manager'], ['ssc', 'ssc-gd'],
+    ['banking', 'ibps-rrb-po'], ['ssc', 'ssc-cgl'], ['railway', 'station-master'],
+].map(([slug, postSlug]) => {
+    const cat = getCategory(slug);
+    const post = findPost(cat, postSlug);
+    if (!post) return null;
+    return { title: post.title, category: cat.name, to: `/jobs/${slug}/${slugify(post.title)}` };
+}).filter(Boolean);
+
 export { categories };

@@ -4,8 +4,6 @@ import { Menu } from 'lucide-react';
 import { categories, navCategories, slugify } from '@/data/jobs';
 import { useSidebar } from '@/components/SidebarProvider';
 
-const available = new Set(categories.map((c) => c.slug));
-
 export default function CategoryNav() {
     const categoryNavRef = useRef(null);
     const dragRef = useRef({ active: false, dragged: false, pointerId: null, startX: 0, lastX: 0 });
@@ -89,32 +87,22 @@ export default function CategoryNav() {
                     onClick={handleClick}
                     className="no-scrollbar flex w-full flex-nowrap items-stretch overflow-x-auto overflow-y-hidden overscroll-x-contain whitespace-nowrap cursor-grab active:cursor-grabbing active:select-none"
                 >
-                    {navCategories.map((name) => {
-                        const slug = slugify(name);
-                        const ready = available.has(slug);
-                        return (
-                            <li key={name} className="shrink-0">
-                                {ready ? (
-                                    <NavLink
-                                        to={`/jobs/${slug}`}
-                                        className={({ isActive }) =>
-                                            `flex h-12 items-center px-4 text-sm font-medium transition-colors ${
-                                                isActive
-                                                    ? 'bg-[#e07b1f] text-white'
-                                                    : 'text-slate-200 hover:bg-white/10 hover:text-white'
-                                            }`
-                                        }
-                                    >
-                                        {name}
-                                    </NavLink>
-                                ) : (
-                                    <span className="flex h-12 cursor-default items-center px-4 text-sm text-slate-400/70">
-                                        {name}
-                                    </span>
-                                )}
-                            </li>
-                        );
-                    })}
+                    {navCategories.map((name) => (
+                        <li key={name} className="shrink-0">
+                            <NavLink
+                                to={`/jobs/${slugify(name)}`}
+                                className={({ isActive }) =>
+                                    `flex h-12 items-center px-4 text-sm font-medium transition-colors ${
+                                        isActive
+                                            ? 'bg-[#e07b1f] text-white'
+                                            : 'text-slate-200 hover:bg-white/10 hover:text-white'
+                                    }`
+                                }
+                            >
+                                {name}
+                            </NavLink>
+                        </li>
+                    ))}
                 </ul>
             </div>
         </nav>
